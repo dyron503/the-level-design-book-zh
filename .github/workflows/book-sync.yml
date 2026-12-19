@@ -1,0 +1,66 @@
+name: Sync English book
+on:
+  schedule:
+    - cron: "17 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: book-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BRANCH: automation/book-sync
+      BASE: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: |
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests
+      - name: Restore pending snapshots and IDs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(gh pr list --head "$BRANCH" --base "$BASE" --json number --jq '.[0].number // empty')" ]; then
+            git switch -c "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit "origin/$BASE"
+            git diff --exit-code "origin/$BASE" -- . ':!translation/sources' ':!translation/pages.json'
+          else
+            git switch -c "$BRANCH"
+          fi
+      - name: Refresh snapshots
+        shell: bash
+        run: |
+          python -m book sync | tee "$RUNNER_TEMP/report.txt"
+          python -m book check
+          cat "$RUNNER_TEMP/report.txt" >> "$GITHUB_STEP_SUMMARY"
+      - name: Propose changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add translation/pages.json translation/sources
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync English book snapshots"
+          fi
+          if git diff --quiet "origin/$BASE"; then exit 0; fi
+          gh auth setup-git
+          git push --force-with-lease origin "HEAD:$BRANCH"
+          if [ -z "$(gh pr list --head "$BRANCH" --base "$BASE" --json number --jq '.[0].number // empty')" ]; then
+            gh pr create --head "$BRANCH" --base "$BASE" --title "同步原书变更" --body '只更新英文快照与目录。合并后运行 python -m book status 查看翻译待办。'
+          fi
