@@ -86,6 +86,7 @@
 
 ## 附录 <a href="#appendix" id="appendix"></a>
 
+* [术语表](appendix/glossary.md)
 * [工具](appendix/tools.md)
 * [资产与资源](appendix/resources/README.md)
   * [推荐讲座](appendix/resources/talks.md)
