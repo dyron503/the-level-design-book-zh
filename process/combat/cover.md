@@ -12,7 +12,7 @@ description: 可阻挡视线、能在战斗和潜行游戏中提供防护的物�
 
 不过掩体的呈现形式各异，从简单的街机风格到配有动画和脚本标记的复杂系统不一而足。和其他战斗机制一样，游戏核心设计的其他方面会影响玩家实际使用掩体的方式。
 
-<figure><img src="../../.gitbook/assets/image (52).png" alt=""><figcaption><p>两种不同掩体游玩风格示意图；将掩体用作移动策略（绕过掩体）和用作战术手段（利用掩体）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0012-f001-5162455f908d.webp" alt=""><figcaption><p>两种不同掩体游玩风格示意图；将掩体用作移动策略（绕过掩体）和用作战术手段（利用掩体）</p></figcaption></figure>
 
 ## 游戏掩体简史
 
@@ -20,13 +20,13 @@ description: 可阻挡视线、能在战斗和潜行游戏中提供防护的物�
 
 像 《半衰期》（1998 年）和 《反恐精英》（1999 年）这类更 「写实」 的射击游戏里，蹲在掩体后至关重要：击杀时间更短，本来也不必花太多时间射击。在此，**利用掩体成为**一种减缓战斗节奏的**战术**。玩家从掩体后射击，而非绕开掩体打。后来的 《光环》（2001 年）采用护盾自动恢复机制，进一步稳定了这种躲避 - 掩蔽节奏，直接奖励找掩体的玩家。
 
-<figure><img src="../../.gitbook/assets/image (53).png" alt=""><figcaption><p>屏幕截图：（左）太空侵略者 （1978 年）、（中）半衰期 （1998 年） 和（右）合金装备 （1998 年） </p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0012-f002-1f8c7e3f2aa0.webp" alt=""><figcaption><p>屏幕截图：（左）太空侵略者 （1978 年）、（中）半衰期 （1998 年） 和（右）合金装备 （1998 年） </p></figcaption></figure>
 
 像《合金装备》（1998 年）这类早期 3D 第三人称动作游戏中，角色能靠墙或蹲在板条箱后。在这里，找掩体成了角色的一种独特动作/状态。掩体系统由此发轫，尽管此时还多用于潜行而非战斗。
 
 2003 年推出，稍显冷门的 _Kill Switch_ 是首款被普遍认可有正式掩体系统的掩体射击游戏。在该机制下，角色能动态贴合掩体，让身体姿势和受击判定框与掩体形状适配。后来 《战争机器》（2006 年）推广了掩体系统，定义了我们如今所知的现代掩体射击游戏类型，如今在《最后生还者》、《全境封锁》 和 《秘境探险》 等系列游戏中很常见。
 
-<figure><img src="../../.gitbook/assets/image (54).png" alt=""><figcaption><p>早期掩体射击游戏的游戏画面截图；（左）<em>Kill Switch</em>（2003年）和（右）《战争机器》（2006年）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0012-f003-ff2939ff0e47.webp" alt=""><figcaption><p>早期掩体射击游戏的游戏画面截图；（左）<em>Kill Switch</em>（2003年）和（右）《战争机器》（2006年）</p></figcaption></figure>
 
 ## &#x20;掩体依托移动发挥作用
 
@@ -52,13 +52,13 @@ description: 可阻挡视线、能在战斗和潜行游戏中提供防护的物�
 
 ### 高度（半高/低 或 全高/高）
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (55).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/p0012-f004-5a6cc3bad6c4.webp" alt="" width="188"><figcaption></figcaption></figure></div>
 
 可从齐腰高的桌子上方射击或翻越，想利用其掩护则需蹲身靠近。玩家躲在高掩体后可防御从高处而来的攻击，但站立或侧身离开掩体时较易暴露。
 
 ### 宽度（窄 或 宽）
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (56).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/p0012-f005-a08c41d3851a.webp" alt="" width="188"><figcaption></figcaption></figure></div>
 
 窄且浅的掩体易暴露玩家，宽且深的掩体提供可靠防护。
 
@@ -66,7 +66,7 @@ description: 可阻挡视线、能在战斗和潜行游戏中提供防护的物�
 
 ### 坚固度（软 或 硬）
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (57).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/p0012-f006-2446c6aa6819.webp" alt="" width="188"><figcaption></figcaption></figure></div>
 
 NPC 会无视灌木、高草丛中的玩家，PVP 游戏中就得另当别论。
 
@@ -74,7 +74,7 @@ NPC 会无视灌木、高草丛中的玩家，PVP 游戏中就得另当别论。
 
 ### 朝向（定向掩体 或 独立掩体）
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (58).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/p0012-f007-41847a3ee933.webp" alt="" width="188"><figcaption></figcaption></figure></div>
 
 定向掩体有攻击盲点，便于攻方迂回，也让防御方队友更好掩护你，适合用于前线。
 
@@ -83,7 +83,7 @@ NPC 会无视灌木、高草丛中的玩家，PVP 游戏中就得另当别论。
 
 ### 垂直属性（战壕 与 高地）
 
-<div align="left"><figure><img src="../../.gitbook/assets/image (59).png" alt="" width="188"><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../../.gitbook/assets/p0012-f008-df0ae7229137.webp" alt="" width="188"><figcaption></figcaption></figure></div>
 
 ### 拐角类型
 

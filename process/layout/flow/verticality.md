@@ -25,7 +25,7 @@ description: 垂直方向上的玩家流动，在关卡里向上或者向下移�
 
 它具有堆叠升高的机制，可以跳到队友肩上，以查看障碍物背后或到达其他方法到不了的地方，这奖励了团队规划和协作。垂直移动可以是情景性的，也可以是战术性的。
 
-<figure><img src="../../../.gitbook/assets/verticality-1.png" alt=""><figcaption><p>《反恐精英》 1.5 中玩家互相堆叠的滑稽例子，来自 GDC 2015：CS:GO 的社区对战关卡设计</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0017-f001-63d1ce929a80.webp" alt=""><figcaption><p>《反恐精英》 1.5 中玩家互相堆叠的滑稽例子，来自 GDC 2015：CS:GO 的社区对战关卡设计</p></figcaption></figure>
 
 ## 楼层平面
 
@@ -51,7 +51,7 @@ _一些资历较老的关卡设计师称之为 「Z 平面」，因为在 3DS Ma
 
 《雷神之锤3：竞技场》（1999）中的多人地图 Q3DM17 「最长的院子」 以使用了十几个跳跃垫和传送器而著称，创造了强大的向上玩家流动。由于掩体很少并且只有有限的地板面积，玩家必须通过空中飞行来躲避炮火，同时小心不要摔死。设计师 Brandon James 使用右下角的远处平台来[平衡](../../combat/map_balance.md)了垂直移动；在这里，狙击手可以轻松地躲避来袭的火箭，并且狙击所有沿着可预测飞行弧线移动的玩家。
 
-<figure><img src="../../../.gitbook/assets/verticality-2.png" alt=""><figcaption><p>Q3DM17 「最长的院子」中跳跃垫和传送器轨迹的示意图，作者 Brandon James，《雷神之锤3：竞技场》（1999 年）</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0017-f002-28cb2efad53b.webp" alt=""><figcaption><p>Q3DM17 「最长的院子」中跳跃垫和传送器轨迹的示意图，作者 Brandon James，《雷神之锤3：竞技场》（1999 年）</p></figcaption></figure>
 
 ## 主机射击游戏的垂直移动
 

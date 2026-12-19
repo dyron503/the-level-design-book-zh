@@ -12,7 +12,7 @@ description: 关卡设计的抽象布局模式，并附有具体示例
 为什么称为「类型学」而不是「类型」？不只是因为学院派们想要显得与众不同。加上「学」一词提醒我们，它是很大的研究领域，是一个互相联结的思想体系。光说「类型」太笼统了。
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/typology-1.png" alt=""><figcaption><p>建筑图表「密集住宅建筑的类型学」，<a href="https://densityarchitecture.wordpress.com/2013/01/21/formal-typologies-of-dense-residential-architectures/">由 Maja Baldea（来自博客）</a></p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0020-f001-87d0461eea89.webp" alt=""><figcaption><p>建筑图表「密集住宅建筑的类型学」，<a href="https://densityarchitecture.wordpress.com/2013/01/21/formal-typologies-of-dense-residential-architectures/">由 Maja Baldea（来自博客）</a></p></figcaption></figure>
 
 在上面的现实世界建筑示意图中，Maja Baldea 思考了组织公寓楼的不同方式。她将这些建筑*抽象*（简化、概括）成没有窗户的方块，因为她感兴趣的不是小细节，而是整体形状、[建筑体量](../../blockout/massing/README.md)和[构图](../../blockout/massing/composition.md)，以**分类不同类型**的住宅建筑。
 
@@ -40,7 +40,7 @@ description: 关卡设计的抽象布局模式，并附有具体示例
 
 ### 通道
 
-<figure><img src="../../../.gitbook/assets/typology-2.png" alt=""></figure>
+<figure><img src="../../../.gitbook/assets/p0020-f002-2fbea42add18.webp" alt=""></figure>
 
 以直线路径穿过空间的结构，例如走廊、河流或峡谷。任何具有单向路径、能引导玩家按预定顺序通过的空间序列的结构都可视为通道。
 
@@ -52,7 +52,7 @@ description: 关卡设计的抽象布局模式，并附有具体示例
 
 在第一人称恐怖游戏《P.T.》（2014）中，玩家需要一遍又一遍地走过同一个走廊，有一个循环机制，当玩家打开最后的门后就会被传送到起点。游戏充分利用了通道结构的特点，如果采用更开放的空间布局，就不会有那么好的效果了。
 
-<figure><img src="../../../.gitbook/assets/typology-3.png" alt=""><figcaption><p>《P.T.》（2014）的平面图和关键路径，来自小岛工作室；为了通关游戏，玩家必须解决隐藏的难题，并在同一条走廊循环至少 12 次</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0020-f003-741a04193340.webp" alt=""><figcaption><p>《P.T.》（2014）的平面图和关键路径，来自小岛工作室；为了通关游戏，玩家必须解决隐藏的难题，并在同一条走廊循环至少 12 次</p></figcaption></figure>
 
 注意该场景对玩家视线的强力控制，迫使玩家盯着拐角处的窗户，或者绕道进入浴室看到镜子和水槽。恐怖元素和令人不安的凹室让玩家放缓脚步，而线性路径与熟悉感的结合，最终营造出一种不安、恐惧与厄运将至的压抑感。我们所能做的只有继续深入，没有退路。
 
@@ -74,7 +74,7 @@ description: 关卡设计的抽象布局模式，并附有具体示例
 
 ### 竞技场
 
-<figure><img src="../../../.gitbook/assets/typology-4.png" alt=""></figure>
+<figure><img src="../../../.gitbook/assets/p0020-f004-00739e10f80d.webp" alt=""></figure>
 
 竞技场是有数条[空间流线](..\flow\circulation.md)的开放区域，并且中央有一些[掩体](..\..\combat\cover.md)。
 

@@ -9,7 +9,7 @@ coverY: 0
 
 ## 关卡的定义
 
-<figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption><p>示意图：标准篮球场盖在 《光环》 中的「血腥峡谷」地图上，由 <a href="https://x.com/neilsonks/status/1658549380691968003">@neilsonks（来自X）</a>制作</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f001-54d387a93b94.webp" alt=""><figcaption><p>示意图：标准篮球场盖在 《光环》 中的「血腥峡谷」地图上，由 <a href="https://x.com/neilsonks/status/1658549380691968003">@neilsonks（来自X）</a>制作</p></figcaption></figure>
 
 **关卡**是游戏进行的空间。试举几个例子：
 
@@ -35,7 +35,7 @@ coverY: 0
 
 _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history_of_the_level_designer.md)
 
-<figure><img src=".gitbook/assets/image (13).png" alt=""><figcaption><p>《神秘海域4》 中 "island arrival" 关卡白盒截图，由 Em Schatz 制作</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f002-e4a840520773.webp" alt=""><figcaption><p>《神秘海域4》 中 "island arrival" 关卡白盒截图，由 Em Schatz 制作</p></figcaption></figure>
 
 ### 关卡设计与场景美术
 
@@ -50,7 +50,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 本书中提及的 「关卡设计」 均指代前者；不过也请记住，玩家体验关卡时感受的是广义上关卡内的全部内容。
 
-<figure><img src=".gitbook/assets/image (14).png" alt=""><figcaption><p>一张对比图：展示了广义关卡的设计、关卡策划的工作（狭义的 「关卡设计」）和关卡美术设计师的工作（ 「场景美术」 ）。配图为 <em>Dust514</em> 中 Gallente Research Facility 地图的开发过程示意</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f003-1dd670600835.webp" alt=""><figcaption><p>一张对比图：展示了广义关卡的设计、关卡策划的工作（狭义的 「关卡设计」）和关卡美术设计师的工作（ 「场景美术」 ）。配图为 <em>Dust514</em> 中 Gallente Research Facility 地图的开发过程示意</p></figcaption></figure>
 
 ### 房间设计与世界设计
 
@@ -60,7 +60,7 @@ _关卡策划历史的更多信息见_ [_关卡设计的历史_](culture/history
 
 要构建情节驱动或剧本式的体验，请像建筑师一样关注每个房间。而对于空间大、玩家多、系统重的游戏来说，用城市规划者的思路做世界设计会更轻松自然。
 
-<figure><img src=".gitbook/assets/image (10).png" alt=""><figcaption><p>《堡垒之夜》 的 「欢乐公园」 俯视图。区块的整体形状比其中每间房屋的单独结构更重要。</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f004-c160f30b5440.webp" alt=""><figcaption><p>《堡垒之夜》 的 「欢乐公园」 俯视图。区块的整体形状比其中每间房屋的单独结构更重要。</p></figcaption></figure>
 
 ### 理论和实践
 
@@ -78,7 +78,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 但归根结底，这没什么大不了的。随便换用这两个词。
 {% endhint %}
 
-<figure><img src=".gitbook/assets/image (11).png" alt=""><figcaption><p>《雷神之锤》 <a href="https://www.quaddicted.com/reviews/ad_v1_80p1final.html">Arcane Dimensions</a> 模组中 start hub 的截图。来自 Simon "sock" O'Callaghan 等</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f005-50f2c986eff9.webp" alt=""><figcaption><p>《雷神之锤》 <a href="https://www.quaddicted.com/reviews/ad_v1_80p1final.html">Arcane Dimensions</a> 模组中 start hub 的截图。来自 Simon "sock" O'Callaghan 等</p></figcaption></figure>
 
 ## 《关卡设计之书》的哲学
 
@@ -90,7 +90,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 许多关卡策划缺乏描述关卡形状和体积的语言，建筑界的[体量](process/blockout/massing/)概念对 Ta 们很有帮助。但很多时候，我们在缺乏背景知识的情况下引用外部知识中的概念；例如，[关键路径](process/layout/critical_path.md)来自工程理论中的关键路径方法：它在工程中用于界定范围和检查依赖性。类似的，当我们缺乏精确的理论和术语时，思维和表达也会相应受限。
 
-<figure><img src=".gitbook/assets/image (18).png" alt=""><figcaption><p>建筑中使用的各种采光策略，作者：Francis Ching，摘自《形式、空间和秩序》</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f006-5a919c414c08.webp" alt=""><figcaption><p>建筑中使用的各种采光策略，作者：Francis Ching，摘自《形式、空间和秩序》</p></figcaption></figure>
 
 ### 全局视野
 
@@ -100,7 +100,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 在工作中，你应当避免陷入机械遵循注意事项之中。关卡不只是房间和盒子，也不只是散布着岩石和植被的场景。关卡具备历史、文化和意图；作为负责任的策划，我们必须时刻考虑完整的游戏体验。
 
-<figure><img src=".gitbook/assets/image (15).png" alt=""><figcaption><p>仍然来自 Steve Lee 在 GDC 2017 上的 「整体关卡设计方法」</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f007-208c627fa266.webp" alt=""><figcaption><p>仍然来自 Steve Lee 在 GDC 2017 上的 「整体关卡设计方法」</p></figcaption></figure>
 
 ### 开放和活力
 
@@ -110,7 +110,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 未署名的书籍文本（以及未署名的图像/内容）根据 Creative Commons BY-NC-SA 4.0 许可证[获得许可](https://book.leveldesignbook.com/appendix/license)。您不能出售这本书，也不能出售任何移植/翻译。**所有副本、翻译和衍生作品必须保持免费和开放获取。**
 
-<figure><img src=".gitbook/assets/image (16).png" alt=""><figcaption><p>所有未注明来源的文本和图像均已获得 CC-BY-NC-SA 4.0<a href="https://book.leveldesignbook.com/appendix/license">许可</a></p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f008-86b6691da778.webp" alt=""><figcaption><p>所有未注明来源的文本和图像均已获得 CC-BY-NC-SA 4.0<a href="https://book.leveldesignbook.com/appendix/license">许可</a></p></figcaption></figure>
 
 ## 本书的使用方法
 
@@ -126,7 +126,7 @@ _不知道要做什么？请参阅我们建议的_[_项目列表_](learning/proj
 
 还有一个附录，其中包含包含推荐软件和游戏引擎的工具列表，以及其他关卡设计[资产和资源](appendix/resources/)的链接 （免费模型和纹理，其他关卡设计书籍的推荐等）最后，我们强烈建议加入关卡设计[社区](appendix/communities.md)，仅仅一本书可无法回报你对关卡设计的爱。
 
-<figure><img src=".gitbook/assets/image (17).png" alt=""><figcaption><p><em>Alba: a wildlife adventure</em> 的早期开放世界白盒截图：游戏由 ustwo Games 开发，图片由<a href="https://medium.com/@ustwogames/the-environment-art-of-alba-a-wildlife-adventure-6bddd8b56955"> Jessie Van Aeist </a>提供</p></figcaption></figure>
+<figure><img src=".gitbook/assets/p0002-f009-77e03dcc9ccb.webp" alt=""><figcaption><p><em>Alba: a wildlife adventure</em> 的早期开放世界白盒截图：游戏由 ustwo Games 开发，图片由<a href="https://medium.com/@ustwogames/the-environment-art-of-alba-a-wildlife-adventure-6bddd8b56955"> Jessie Van Aeist </a>提供</p></figcaption></figure>
 
 下一步怎么办？
 

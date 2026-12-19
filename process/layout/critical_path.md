@@ -23,7 +23,7 @@ description: 完成单人关卡的最简/主要玩家路径
 
 ​     *有关绘制平面图的更多信息，请参阅[关卡草图](README.md)。*
 
-<figure><img src="../../.gitbook/assets/criticalpath.png" alt=""><figcaption><p>示例关卡草图，标注了关键路径和带编号的玩法节拍</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0018-f001-60d27317fa56.webp" alt=""><figcaption><p>示例关卡草图，标注了关键路径和带编号的玩法节拍</p></figcaption></figure>
 
 ## 关键路径作为限定范围的工具
 
@@ -34,7 +34,7 @@ description: 完成单人关卡的最简/主要玩家路径
 - 关卡的每一部分重要性如何？
 - 如果某些东西不在关键路径上，那么只有一部分玩家会看到。那是否值得制作？
 
-<figure><img src="../../.gitbook/assets/criticalpath-1.png" alt=""><figcaption><p>黄色阴影区域可以在不影响关键路径的情况下移除</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0018-f002-2e2bb644ffaf.webp" alt=""><figcaption><p>黄色阴影区域可以在不影响关键路径的情况下移除</p></figcaption></figure>
 
 关键路径帮助我们想象一个「最小可行」的关卡草图是怎样的。
 
@@ -44,7 +44,7 @@ description: 完成单人关卡的最简/主要玩家路径
 
 如果我们删除所有的支线区域呢？那关卡是否仍然满足我们的体验和设计目标？那样的话，我们可能需要重新设计整个关键路径……
 
-<figure><img src="../../.gitbook/assets/criticalpath-2.png" alt=""><figcaption><p>如果我们删掉所有「不必要」的区域会怎样？现在搭建关卡的工作量减少了，但它还能满足我们的体验目标吗？</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0018-f003-212256c4ae25.webp" alt=""><figcaption><p>如果我们删掉所有「不必要」的区域会怎样？现在搭建关卡的工作量减少了，但它还能满足我们的体验目标吗？</p></figcaption></figure>
 
 ## 反对关键路径？
 
@@ -58,7 +58,7 @@ description: 完成单人关卡的最简/主要玩家路径
 >
 > —— Martin Hollis，《黄金眼007》（N64）制作人，引自 Chris DeLeon 的文章《反设计/逆向游戏设计在 黄金眼007 中的应用》
 
-<figure><img src="../../.gitbook/assets/criticalpath-3.png" alt=""><figcaption><p>《黄金眼007》（1997）中「表面」关卡的几何结构，由 Chris DeLeon 截图。https://imgur.com/a/MY59R</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0018-f004-f23723cd17b1.webp" alt=""><figcaption><p>《黄金眼007》（1997）中「表面」关卡的几何结构，由 Chris DeLeon 截图。https://imgur.com/a/MY59R</p></figcaption></figure>
 
 ## 关键路径案例：《死亡循环》（2021）
 
@@ -68,7 +68,7 @@ description: 完成单人关卡的最简/主要玩家路径
 
 这张简化的关卡流程图省略了不必要的细节，以突出整体结构，这对于传达[节奏设计](../pre_production/pacing.md)非常有用。请注意下图的白色箭头并不完全和地图地形匹配，但仍然传达了大量关于预期路线的信息。尽管玩家一开始有 3 条路径可选，但这些路径最终都会汇聚到地图另一端的 Boss 区域的两个入口。
 
-<figure><img src="../../.gitbook/assets/criticalpath-4.png" alt=""><figcaption><p>《死亡循环》（2021）地图「复杂区」的关卡流程图，<a href="https://sylvainmenguy.com/en/project/deathloop">由 Sylvain Menguy 设计，来自 SylvainMenguy.com</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f008-f39cd99e21d4.webp" alt=""><figcaption><p>《死亡循环》（2021）地图「复杂区」的关卡流程图，<a href="https://sylvainmenguy.com/en/project/deathloop">由 Sylvain Menguy 设计，来自 SylvainMenguy.com</a></p></figcaption></figure>
 
 > 「这张地图从一开始就设计为支持多人玩法，允许另一名玩家在下午或晚上入侵。因此，在这两个时间段中，玩家对关卡布局的理解会有所不同，而与反派角色朱丽安娜的遭遇战也会不同——她会来追捕柯尔特并给他制造麻烦。
 >

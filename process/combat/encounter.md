@@ -17,7 +17,7 @@ description: 一系列开放式挑战构成的连贯过程；通常是与NPC战�
 
 _（待完成）非暴力挑战设计详情，见 「谜题」_&#x20;
 
-<figure><img src="../../.gitbook/assets/image (48).png" alt=""><figcaption><p>出自迈克尔·巴克利（Michael Barclay）、山姆·豪尔斯（Sam Howels）与皮特·埃利斯（Pete Ellis）在 2016 年欧洲游戏开发者大会（GDC Europe 2016）上的 《制造冲突：AAA级动作游戏的战斗设计》（"Creating Conflict: Combat Design for AAA Action Games"）演讲，展示了基于掩体的军事射击游戏战斗前线示意图。<a href="https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for">（示意图来源：GdcVault.com）</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f003-bc6a724ac433.webp" alt=""><figcaption><p>出自迈克尔·巴克利（Michael Barclay）、山姆·豪尔斯（Sam Howels）与皮特·埃利斯（Pete Ellis）在 2016 年欧洲游戏开发者大会（GDC Europe 2016）上的 《制造冲突：AAA级动作游戏的战斗设计》（"Creating Conflict: Combat Design for AAA Action Games"）演讲，展示了基于掩体的军事射击游戏战斗前线示意图。<a href="https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for">（示意图来源：GdcVault.com）</a></p></figcaption></figure>
 
 ## 战斗的故事
 
@@ -95,7 +95,7 @@ _涉及使用不同敌人类型的内容，见_ [_「敌人设计」_](enemy_des
 
 <table><thead><tr><th>组合 X 类敌人时……</th><th width="187">功能</th><th>对玩家的影响</th></tr></thead><tbody><tr><td>1</td><td>教学关卡、缓冲部分</td><td>玩家起初关注单一敌人。解决掉之后，战斗便十分简单。</td></tr><tr><td>2</td><td>「常规」 部分</td><td>两类敌人相互配合，给战斗带来趣味。</td></tr><tr><td>3</td><td>「复杂」 战斗</td><td>同时处理三种关系在打游戏时和社交中同样困难。</td></tr><tr><td>4</td><td>「激战」</td><td>为了保持战斗易于理解，让两帮人以 2v2 形式互斗。</td></tr><tr><td>5类以上</td><td>「割草」</td><td>完全是混战。玩家起初很振奋，但最终不可避免会仅集中在战斗的一小部分中。</td></tr></tbody></table>
 
-<figure><img src="../../.gitbook/assets/image (49).png" alt=""><figcaption><p>《毁灭战士 2》 中有这么多种怪物。你要是同时和它们对打的话，也就开头那一秒钟会有点意思罢。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0010-f001-7ca4caa83905.webp" alt=""><figcaption><p>《毁灭战士 2》 中有这么多种怪物。你要是同时和它们对打的话，也就开头那一秒钟会有点意思罢。</p></figcaption></figure>
 
 ## 玩家角色类型
 
@@ -124,9 +124,9 @@ _玩家角色的分类及研究见_[_玩家角色_](../blockout/playtesting/play
 
 待完成：拆解 Sock 的图表并单独讨论它们
 
-<figure><img src="../../.gitbook/assets/image (50).png" alt=""><figcaption><p>西蒙·奥卡拉汉（Simon O'Callaghan）绘制的多种遭遇战场地设计图</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0011-f003-60fe54fb97fc.webp" alt=""><figcaption><p>西蒙·奥卡拉汉（Simon O'Callaghan）绘制的多种遭遇战场地设计图</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (51).png" alt=""><figcaption><p>西蒙·奥卡拉汉提供：不同的 FPS 遭遇战元素</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0011-f004-cf3dc6def28d.webp" alt=""><figcaption><p>西蒙·奥卡拉汉提供：不同的 FPS 遭遇战元素</p></figcaption></figure>
 
 ## 示例：《战神》（2018年）中的 Boss 战
 
@@ -154,7 +154,7 @@ _玩家角色的分类及研究见_[_玩家角色_](../blockout/playtesting/play
 
 
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>《战神（2018）》里女武神之攻击模式拆解表，<a href="https://twitter.com/jasondeheras/status/1376005158656638977">来自杰森·德·赫拉斯的推特</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0003-f003-ae5c9c6656dc.webp" alt=""><figcaption><p>《战神（2018）》里女武神之攻击模式拆解表，<a href="https://twitter.com/jasondeheras/status/1376005158656638977">来自杰森·德·赫拉斯的推特</a></p></figcaption></figure>
 
 ## 示例：《羞辱》中的潜行首领
 
@@ -169,7 +169,7 @@ _玩家角色的分类及研究见_[_玩家角色_](../blockout/playtesting/play
 
 南丁格尔最早的设计文档（如下），给这场对决定了明确的目标，也解释了把场地弄成这么个不多见的封闭布局。另外，《羞辱》 是 「沉浸式模拟」 RPG，玩家技能很多；她就画了流程图，推断玩家都有什么打法，以及怎么让战斗脚本把特殊情况处理妥当。不过呢，就像她自己说的，这文档读起来老费劲了；设计方案写得太细，不一定就能让规划和设计变得更好。
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption><p>达娜·南丁格尔的《羞辱》 Boss 战设计文档(https://twitter.com/DanaENight/status/1370643659792744449)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f008-0859bd83113c.webp" alt=""><figcaption><p>达娜·南丁格尔的《羞辱》 Boss 战设计文档(https://twitter.com/DanaENight/status/1370643659792744449)</p></figcaption></figure>
 
 {% embed url="https://youtu.be/yE3yO4zMMgg" %}
 这场 Boss 战要是用不触发警报的 「幽灵模式」 悄悄通关，能不能达到南丁格尔想要的效果？和最开始的设计思路比起来，又有何不同？
