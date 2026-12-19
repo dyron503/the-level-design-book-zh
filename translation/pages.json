@@ -1,0 +1,754 @@
+{
+  "P0001": {
+    "slug": "master",
+    "zh": "README.md",
+    "order": 1,
+    "depth": 0,
+    "title": "The Level Design Book",
+    "latest": "a7148769fa3bbe6f"
+  },
+  "P0002": {
+    "slug": "introduction",
+    "zh": "what_is_level_design.md",
+    "order": 2,
+    "depth": 0,
+    "title": "What is level design",
+    "latest": "78fa040680d4b2dc"
+  },
+  "P0003": {
+    "slug": "process/overview",
+    "zh": "process/quickstart.md",
+    "order": 3,
+    "depth": 1,
+    "title": "How to make a level",
+    "latest": "6acceb237c71d1ac"
+  },
+  "P0004": {
+    "slug": "process/preproduction",
+    "zh": "process/pre_production/README.md",
+    "order": 4,
+    "depth": 1,
+    "title": "Pre-production",
+    "latest": "3eaf1b16e2c29a94"
+  },
+  "P0005": {
+    "slug": "process/preproduction/pacing",
+    "zh": "process/pre_production/pacing.md",
+    "order": 5,
+    "depth": 2,
+    "title": "Pacing",
+    "latest": "3ee9f0eefd46d27d"
+  },
+  "P0006": {
+    "slug": "process/preproduction/research",
+    "zh": "process/pre_production/research.md",
+    "order": 6,
+    "depth": 2,
+    "title": "Research",
+    "latest": "8da5d6495b5e4b20"
+  },
+  "P0007": {
+    "slug": "process/preproduction/worldbuilding",
+    "zh": "process/pre_production/worldbuilding.md",
+    "order": 7,
+    "depth": 2,
+    "title": "Worldbuilding",
+    "latest": "187262b9b9bb86c2"
+  },
+  "P0008": {
+    "slug": "process/preproduction/scope",
+    "zh": "process/pre_production/scope.md",
+    "order": 8,
+    "depth": 2,
+    "title": "Scope",
+    "latest": "05b06e8b75d5f8a8"
+  },
+  "P0009": {
+    "slug": "process/combat",
+    "zh": "process/combat/README.md",
+    "order": 9,
+    "depth": 1,
+    "title": "Combat",
+    "latest": "c3e1ee74ae321617"
+  },
+  "P0010": {
+    "slug": "process/combat/enemy",
+    "zh": "process/combat/enemy_design.md",
+    "order": 10,
+    "depth": 2,
+    "title": "Enemy design",
+    "latest": "caaafdb6aeee1df1"
+  },
+  "P0011": {
+    "slug": "process/combat/encounter",
+    "zh": "process/combat/encounter.md",
+    "order": 11,
+    "depth": 2,
+    "title": "Encounter",
+    "latest": "2f5e197da8c5e66e"
+  },
+  "P0012": {
+    "slug": "process/combat/cover",
+    "zh": "process/combat/cover.md",
+    "order": 12,
+    "depth": 2,
+    "title": "Cover",
+    "latest": "237aac6b0cc0dfac"
+  },
+  "P0013": {
+    "slug": "process/combat/balance",
+    "zh": "process/combat/map_balance.md",
+    "order": 13,
+    "depth": 2,
+    "title": "Map balance",
+    "latest": "f2e6b960aa25ab8a"
+  },
+  "P0014": {
+    "slug": "process/layout",
+    "zh": "process/layout/README.md",
+    "order": 14,
+    "depth": 1,
+    "title": "Layout",
+    "latest": "b66cf2ea88ed3acc"
+  },
+  "P0015": {
+    "slug": "process/layout/flow",
+    "zh": "process/layout/flow/README.md",
+    "order": 15,
+    "depth": 2,
+    "title": "Flow",
+    "latest": "bfc9e237beea2fdb"
+  },
+  "P0016": {
+    "slug": "process/layout/flow/circulation",
+    "zh": "process/layout/flow/circulation.md",
+    "order": 16,
+    "depth": 3,
+    "title": "Circulation",
+    "latest": "441dc43e47615eee"
+  },
+  "P0017": {
+    "slug": "process/layout/flow/verticality",
+    "zh": "process/layout/flow/verticality.md",
+    "order": 17,
+    "depth": 3,
+    "title": "Verticality",
+    "latest": "3058c012af48af59"
+  },
+  "P0018": {
+    "slug": "process/layout/criticalpath",
+    "zh": "process/layout/critical_path.md",
+    "order": 18,
+    "depth": 2,
+    "title": "Critical path",
+    "latest": "f232bd1f28748f4a"
+  },
+  "P0019": {
+    "slug": "process/layout/parti",
+    "zh": "process/layout/parti.md",
+    "order": 19,
+    "depth": 2,
+    "title": "Parti",
+    "latest": "f08eecec9266098f"
+  },
+  "P0020": {
+    "slug": "process/layout/typology",
+    "zh": "process/layout/typology/README.md",
+    "order": 20,
+    "depth": 2,
+    "title": "Typology",
+    "latest": "1a3fcc264646619a"
+  },
+  "P0021": {
+    "slug": "process/layout/typology/gates",
+    "zh": "process/layout/typology/gates.md",
+    "order": 21,
+    "depth": 3,
+    "title": "Gates",
+    "latest": "654a5c7ff00c72a0"
+  },
+  "P0022": {
+    "slug": "process/blockout",
+    "zh": "process/blockout/README.md",
+    "order": 22,
+    "depth": 1,
+    "title": "Blockout",
+    "latest": "94f3a4f78e15523b"
+  },
+  "P0023": {
+    "slug": "process/blockout/massing",
+    "zh": "process/blockout/massing/README.md",
+    "order": 23,
+    "depth": 2,
+    "title": "Massing",
+    "latest": "bda51db9a22c9289"
+  },
+  "P0024": {
+    "slug": "process/blockout/massing/landscape",
+    "zh": "process/blockout/massing/landscape.md",
+    "order": 24,
+    "depth": 3,
+    "title": "Landscape",
+    "latest": "625bf36137306bf1"
+  },
+  "P0025": {
+    "slug": "process/blockout/massing/composition",
+    "zh": "process/blockout/massing/composition.md",
+    "order": 25,
+    "depth": 3,
+    "title": "Composition",
+    "latest": "0676f3cc8c3782e0"
+  },
+  "P0026": {
+    "slug": "process/blockout/massing/prospect-refuge",
+    "zh": "process/blockout/massing/prospect-refuge.md",
+    "order": 26,
+    "depth": 3,
+    "title": "Prospect-refuge",
+    "latest": "17470f091f2330d4"
+  },
+  "P0027": {
+    "slug": "process/blockout/metrics",
+    "zh": "process/blockout/metrics/README.md",
+    "order": 27,
+    "depth": 2,
+    "title": "Metrics",
+    "latest": "66cdbd29f8e8e9d7"
+  },
+  "P0028": {
+    "slug": "process/blockout/metrics/modular",
+    "zh": "process/blockout/metrics/modular.md",
+    "order": 28,
+    "depth": 3,
+    "title": "Modular kit design",
+    "latest": "05dbc3fdeaa4f0c0"
+  },
+  "P0029": {
+    "slug": "process/blockout/metrics/doom",
+    "zh": "process/blockout/metrics/doom.md",
+    "order": 29,
+    "depth": 3,
+    "title": "Doom metrics",
+    "latest": "2ec3d224614d370b"
+  },
+  "P0030": {
+    "slug": "process/blockout/metrics/quake",
+    "zh": "process/blockout/metrics/quake.md",
+    "order": 30,
+    "depth": 3,
+    "title": "Quake metrics",
+    "latest": "d051d1930d2b341f"
+  },
+  "P0031": {
+    "slug": "process/blockout/wayfinding",
+    "zh": "process/blockout/wayfinding.md",
+    "order": 31,
+    "depth": 2,
+    "title": "Wayfinding",
+    "latest": "e3e18f9ff9f03aac"
+  },
+  "P0032": {
+    "slug": "process/blockout/playtesting",
+    "zh": "process/blockout/playtesting/README.md",
+    "order": 32,
+    "depth": 2,
+    "title": "Playtesting",
+    "latest": "b17e002ac66002f6"
+  },
+  "P0033": {
+    "slug": "process/blockout/playtesting/persona",
+    "zh": "process/blockout/playtesting/player_persona.md",
+    "order": 33,
+    "depth": 3,
+    "title": "Player persona",
+    "latest": "ca4e57d63463465e"
+  },
+  "P0034": {
+    "slug": "process/scripting",
+    "zh": "process/scripting/README.md",
+    "order": 34,
+    "depth": 1,
+    "title": "Scripting",
+    "latest": "fdd09cd0afb95cf4"
+  },
+  "P0035": {
+    "slug": "process/scripting/nav",
+    "zh": "process/scripting/navigation.md",
+    "order": 35,
+    "depth": 2,
+    "title": "(stub) Navigation",
+    "latest": "ec282b50a197410c"
+  },
+  "P0036": {
+    "slug": "process/scripting/doors",
+    "zh": "process/scripting/doors.md",
+    "order": 36,
+    "depth": 2,
+    "title": "Doors",
+    "latest": "cfa1b8609bad38a0"
+  },
+  "P0037": {
+    "slug": "process/lighting",
+    "zh": "process/lighting/README.md",
+    "order": 37,
+    "depth": 1,
+    "title": "Lighting",
+    "latest": "c599b3ab9a640774"
+  },
+  "P0038": {
+    "slug": "process/lighting/three-point",
+    "zh": "process/lighting/three_point_lighting.md",
+    "order": 38,
+    "depth": 2,
+    "title": "Three point lighting",
+    "latest": "8fe661133a125912"
+  },
+  "P0039": {
+    "slug": "process/lighting/d6-lighting",
+    "zh": "process/lighting/d6_lighting.md",
+    "order": 39,
+    "depth": 2,
+    "title": "D6 lighting",
+    "latest": "68df36a4876f3fb1"
+  },
+  "P0040": {
+    "slug": "process/lighting/darkness",
+    "zh": "process/lighting/lighting_for_darkness.md",
+    "order": 40,
+    "depth": 2,
+    "title": "Lighting for darkness",
+    "latest": "e1ac2dba7cfd3bd5"
+  },
+  "P0041": {
+    "slug": "process/env-art",
+    "zh": "process/environment_art/README.md",
+    "order": 41,
+    "depth": 1,
+    "title": "Environment Art",
+    "latest": "09274da43ace0122"
+  },
+  "P0042": {
+    "slug": "process/env-art/psychology",
+    "zh": "process/environment_art/shape_and_color_phychology.md",
+    "order": 42,
+    "depth": 2,
+    "title": "Shape and color psychology",
+    "latest": "0b6cfcd5186ec782"
+  },
+  "P0043": {
+    "slug": "process/env-art/texturing",
+    "zh": "process/environment_art/texture.md",
+    "order": 43,
+    "depth": 2,
+    "title": "Texturing",
+    "latest": "9de08f921fdc946c"
+  },
+  "P0044": {
+    "slug": "process/env-art/storytelling",
+    "zh": "process/environment_art/storytelling.md",
+    "order": 44,
+    "depth": 2,
+    "title": "Storytelling",
+    "latest": "c2614dae9e67c870"
+  },
+  "P0045": {
+    "slug": "process/env-art/optimization",
+    "zh": "process/environment_art/optimization.md",
+    "order": 45,
+    "depth": 2,
+    "title": "Optimization",
+    "latest": "c36496dd9dde3d29"
+  },
+  "P0046": {
+    "slug": "process/release",
+    "zh": "process/release.md",
+    "order": 46,
+    "depth": 1,
+    "title": "Release",
+    "latest": "56e87a2cb1bfe949"
+  },
+  "P0047": {
+    "slug": "culture/overview",
+    "zh": "culture/level_design_as_culture.md",
+    "order": 47,
+    "depth": 1,
+    "title": "Level design as culture",
+    "latest": "ff1468506a4bb0e4"
+  },
+  "P0048": {
+    "slug": "culture/history-level-designer",
+    "zh": "culture/history_of_the_level_designer.md",
+    "order": 48,
+    "depth": 1,
+    "title": "History of the level designer",
+    "latest": "a889d92948b218f0"
+  },
+  "P0049": {
+    "slug": "culture/zero-player",
+    "zh": "culture/zero_player_level_design.md",
+    "order": 49,
+    "depth": 1,
+    "title": "Zero player level design",
+    "latest": "a577b8ae0b2ee4b4"
+  },
+  "P0050": {
+    "slug": "culture/unfinished-pages",
+    "zh": "culture/unfinished_pages/README.md",
+    "order": 50,
+    "depth": 1,
+    "title": "(unfinished pages)",
+    "latest": "65cfec5cde450ad7"
+  },
+  "P0051": {
+    "slug": "culture/unfinished-pages/history-of-architecture",
+    "zh": "culture/unfinished_pages/history_of_architecture.md",
+    "order": 51,
+    "depth": 2,
+    "title": "History of architecture",
+    "latest": "2eb62320d420b2b0"
+  },
+  "P0052": {
+    "slug": "culture/unfinished-pages/structural-engineering-primer",
+    "zh": "culture/unfinished_pages/structural_engineering_primer.md",
+    "order": 52,
+    "depth": 2,
+    "title": "Structural engineering primer",
+    "latest": "3601f073715e4878"
+  },
+  "P0053": {
+    "slug": "culture/unfinished-pages/history-of-environment-art",
+    "zh": "culture/unfinished_pages/history_of_environment_art.md",
+    "order": 53,
+    "depth": 2,
+    "title": "History of environment art",
+    "latest": "d1f3f1d53eb1d954"
+  },
+  "P0054": {
+    "slug": "culture/unfinished-pages/history-of-furniture",
+    "zh": "culture/unfinished_pages/history_of_furniture.md",
+    "order": 54,
+    "depth": 2,
+    "title": "History of furniture",
+    "latest": "fc0069ab5437cb0e"
+  },
+  "P0055": {
+    "slug": "culture/unfinished-pages/history-encounter-design",
+    "zh": "culture/unfinished_pages/history_of_encounter_design.md",
+    "order": 55,
+    "depth": 2,
+    "title": "History of encounter design",
+    "latest": "4f0c2297ccebbd50"
+  },
+  "P0056": {
+    "slug": "studies/overview",
+    "zh": "studies/how_to_study_a_level.md",
+    "order": 56,
+    "depth": 1,
+    "title": "How to study a level",
+    "latest": "e1d9b3aeffb32337"
+  },
+  "P0057": {
+    "slug": "studies/sp",
+    "zh": "studies/single_player_studies/README.md",
+    "order": 57,
+    "depth": 1,
+    "title": "Single player studies",
+    "latest": "59e281ff8e018b44"
+  },
+  "P0058": {
+    "slug": "studies/sp/undead-burg",
+    "zh": "studies/single_player_studies/undead_burg_dark_souls_1.md",
+    "order": 58,
+    "depth": 2,
+    "title": "Undead Burg (Dark Souls 1)",
+    "latest": "45b6cec221ccf706"
+  },
+  "P0059": {
+    "slug": "studies/sp/assassins",
+    "zh": "studies/single_player_studies/assassins-thief-1.md",
+    "order": 59,
+    "depth": 2,
+    "title": "Assassins (Thief 1)",
+    "latest": "700097c7adc1c00d"
+  },
+  "P0060": {
+    "slug": "studies/sp/cradle",
+    "zh": "studies/single_player_studies/stub_the_cradie_thief_3.md",
+    "order": 60,
+    "depth": 2,
+    "title": "(STUB) The Cradle (Thief 3)",
+    "latest": "e9188b81bee2a4d9"
+  },
+  "P0061": {
+    "slug": "studies/sp/sapienza",
+    "zh": "studies/single_player_studies/stub_sapienza_hitman.md",
+    "order": 61,
+    "depth": 2,
+    "title": "(STUB) Sapienza (Hitman)",
+    "latest": "d21588bf982d14d0"
+  },
+  "P0062": {
+    "slug": "studies/sp/silent-cartographer",
+    "zh": "studies/single_player_studies/stub_silent_cartographer_halo.md",
+    "order": 62,
+    "depth": 2,
+    "title": "(STUB) Silent Cartographer (Halo 1)",
+    "latest": "7535d4ca843821eb"
+  },
+  "P0063": {
+    "slug": "studies/mp",
+    "zh": "studies/multiplayer_studies/README.md",
+    "order": 63,
+    "depth": 1,
+    "title": "Multiplayer studies",
+    "latest": "570bb296fd5195f7"
+  },
+  "P0064": {
+    "slug": "studies/mp/chill-out",
+    "zh": "studies/multiplayer_studies/chill_out_halo.md",
+    "order": 64,
+    "depth": 2,
+    "title": "Chill Out (Halo 1)",
+    "latest": "0883b155a32bd18a"
+  },
+  "P0065": {
+    "slug": "studies/mp/de_dust2",
+    "zh": "studies/multiplayer_studies/stub_dust2_counter_strike.md",
+    "order": 65,
+    "depth": 2,
+    "title": "(STUB) de\\_dust2 (Counter-Strike)",
+    "latest": "698449a1f0a1568e"
+  },
+  "P0066": {
+    "slug": "studies/irl",
+    "zh": "studies/real_world_studies/README.md",
+    "order": 66,
+    "depth": 1,
+    "title": "Real world studies",
+    "latest": "9ed39390c28ed774"
+  },
+  "P0067": {
+    "slug": "studies/irl/disneyland",
+    "zh": "studies/real_world_studies/disneyland_ca_us.md",
+    "order": 67,
+    "depth": 2,
+    "title": "Disneyland (California, USA)",
+    "latest": "cbdacc08ac0e2acd"
+  },
+  "P0068": {
+    "slug": "studies/irl/stub-las-vegas-nevada-usa",
+    "zh": "studies/real_world_studies/stub_lvc_us.md",
+    "order": 68,
+    "depth": 2,
+    "title": "(STUB) Las Vegas (Nevada, USA)",
+    "latest": "71323a94d08a1f6d"
+  },
+  "P0069": {
+    "slug": "learning/notes",
+    "zh": "learning/notes_for_educators.md",
+    "order": 69,
+    "depth": 1,
+    "title": "Notes for educators",
+    "latest": "ccd6feb2330edaf6"
+  },
+  "P0070": {
+    "slug": "learning/projects",
+    "zh": "learning/project_plans/README.md",
+    "order": 70,
+    "depth": 1,
+    "title": "Project plans",
+    "latest": "f4a7d115cd7bf4bb"
+  },
+  "P0071": {
+    "slug": "learning/projects/classic-combat",
+    "zh": "learning/project_plans/classic_combat.md",
+    "order": 71,
+    "depth": 2,
+    "title": "Classic Combat",
+    "latest": "45516c5a06d1da73"
+  },
+  "P0072": {
+    "slug": "learning/projects/unfinished-wip-pages",
+    "zh": "learning/projects/unfinished-wip-pages.md",
+    "order": 72,
+    "depth": 2,
+    "title": "(Unfinished WIP pages)",
+    "latest": "976e805adb785075"
+  },
+  "P0073": {
+    "slug": "learning/projects/unfinished-wip-pages/modern-combat",
+    "zh": "learning/projects/unfinished-wip-pages/modern-combat.md",
+    "order": 73,
+    "depth": 3,
+    "title": "Modern Combat",
+    "latest": "b6e500b2660452bb"
+  },
+  "P0074": {
+    "slug": "learning/projects/unfinished-wip-pages/modern-stealth",
+    "zh": "learning/projects/unfinished-wip-pages/modern-stealth.md",
+    "order": 74,
+    "depth": 3,
+    "title": "Modern Stealth",
+    "latest": "9d98d7bfbf2e86c9"
+  },
+  "P0075": {
+    "slug": "learning/projects/unfinished-wip-pages/exercise-direct-lighting",
+    "zh": "learning/projects/unfinished-wip-pages/exercise-direct-lighting.md",
+    "order": 75,
+    "depth": 3,
+    "title": "Exercise: Direct Lighting",
+    "latest": "50e19f52559b6af1"
+  },
+  "P0076": {
+    "slug": "learning/projects/unfinished-wip-pages/exercise-whiteboard-2d",
+    "zh": "learning/projects/unfinished-wip-pages/exercise-whiteboard-2d.md",
+    "order": 76,
+    "depth": 3,
+    "title": "Exercise: Whiteboard 2D",
+    "latest": "8bb5ee129d8ed72c"
+  },
+  "P0077": {
+    "slug": "learning/projects/unfinished-wip-pages/level-design-portfolio",
+    "zh": "learning/projects/unfinished-wip-pages/level-design-portfolio.md",
+    "order": 77,
+    "depth": 3,
+    "title": "Level Design Portfolio",
+    "latest": "a4eee36f7c81824e"
+  },
+  "P0078": {
+    "slug": "learning/projects/unfinished-wip-pages/adaptation",
+    "zh": "learning/projects/unfinished-wip-pages/adaptation.md",
+    "order": 78,
+    "depth": 3,
+    "title": "Design Test: Adaptation",
+    "latest": "5a9bc163f1501753"
+  },
+  "P0079": {
+    "slug": "learning/projects/unfinished-wip-pages/exercise-floorplan",
+    "zh": "learning/projects/unfinished-wip-pages/exercise-floorplan.md",
+    "order": 79,
+    "depth": 3,
+    "title": "Exercise: Layout",
+    "latest": "07ffdad3d68c7cb9"
+  },
+  "P0080": {
+    "slug": "learning/projects/unfinished-wip-pages/verticality",
+    "zh": "learning/projects/unfinished-wip-pages/verticality.md",
+    "order": 80,
+    "depth": 3,
+    "title": "Exercise: Verticality",
+    "latest": "d9c55e1e75e5fc3d"
+  },
+  "P0081": {
+    "slug": "appendix/tools",
+    "zh": "appendix/tools.md",
+    "order": 81,
+    "depth": 1,
+    "title": "Tools",
+    "latest": "70a88fa26f91ef70"
+  },
+  "P0082": {
+    "slug": "appendix/tools/trenchbroom",
+    "zh": "appendix/tools/trenchbroom.md",
+    "order": 82,
+    "depth": 2,
+    "title": "TrenchBroom",
+    "latest": "5d2a32269d7fc18d"
+  },
+  "P0083": {
+    "slug": "appendix/resources",
+    "zh": "appendix/resources/README.md",
+    "order": 83,
+    "depth": 1,
+    "title": "Assets & Resources",
+    "latest": "cabe4e76d746cd4d"
+  },
+  "P0084": {
+    "slug": "appendix/resources/talks",
+    "zh": "appendix/resources/talks.md",
+    "order": 84,
+    "depth": 2,
+    "title": "Recommended talks",
+    "latest": "dad66053dabceadc"
+  },
+  "P0085": {
+    "slug": "appendix/resources/books",
+    "zh": "appendix/resources/books.md",
+    "order": 85,
+    "depth": 2,
+    "title": "Recommended books",
+    "latest": "d5c03e1f18fc1da0"
+  },
+  "P0086": {
+    "slug": "appendix/resources/quake",
+    "zh": "appendix/resources/quake.md",
+    "order": 86,
+    "depth": 2,
+    "title": "Quake resources",
+    "latest": "d0724a892cc5a2b6"
+  },
+  "P0087": {
+    "slug": "appendix/resources/quake/how-to-package",
+    "zh": "appendix/resources/quake/how-to-package.md",
+    "order": 87,
+    "depth": 3,
+    "title": "How to package a Quake map/mod",
+    "latest": "fe995fa40992b760"
+  },
+  "P0088": {
+    "slug": "appendix/resources/formats",
+    "zh": "appendix/resources/formats.md",
+    "order": 88,
+    "depth": 2,
+    "title": "File formats",
+    "latest": "7677516086fca565"
+  },
+  "P0089": {
+    "slug": "appendix/resources/formats/fgd",
+    "zh": "appendix/resources/formats/fgd.md",
+    "order": 89,
+    "depth": 3,
+    "title": "FGD file format",
+    "latest": "7bfb3a7ac0319dc5"
+  },
+  "P0090": {
+    "slug": "appendix/resources/formats/map",
+    "zh": "appendix/resources/formats/map.md",
+    "order": 90,
+    "depth": 3,
+    "title": "MAP file format",
+    "latest": "82e3dc623886065c"
+  },
+  "P0091": {
+    "slug": "appendix/resources/formats/mdl",
+    "zh": "appendix/resources/formats/mdl.md",
+    "order": 91,
+    "depth": 3,
+    "title": "MDL file format",
+    "latest": "91aefadc2612ed9e"
+  },
+  "P0092": {
+    "slug": "appendix/communities",
+    "zh": "appendix/communities.md",
+    "order": 92,
+    "depth": 1,
+    "title": "Communities",
+    "latest": "fcc8de92f5864106"
+  },
+  "P0093": {
+    "slug": "appendix/about",
+    "zh": "appendix/about_this_book_and_authors.md",
+    "order": 93,
+    "depth": 1,
+    "title": "About this book / authors",
+    "latest": "f17c029423d13ce3"
+  },
+  "P0094": {
+    "slug": "appendix/license",
+    "zh": "appendix/licence_copyright.md",
+    "order": 94,
+    "depth": 1,
+    "title": "License / copyright",
+    "latest": "aee7f0bc480a1eb8"
+  }
+}

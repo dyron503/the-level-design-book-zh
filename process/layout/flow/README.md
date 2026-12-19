@@ -14,7 +14,7 @@ description: 在关卡中移动是怎样的体验
 不要混淆玩家流动（关卡设计）和[心流（游戏设计）](https://www.gamasutra.com/view/feature/166972/cognitive_flow_the_psychology_of_.php)。心流理论是关于当玩家的能力和挑战难度匹配的时候，进入高度专注的 「心流状态」。
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/flow.png" alt=""><figcaption><p>斯帕（F1）和戴通纳（NASCAR）有着弯道编号的赛道地图，Will Pittenger 制作（CC-BY-SA 许可证）</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f001-0e77ab75861f.webp" alt=""><figcaption><p>斯帕（F1）和戴通纳（NASCAR）有着弯道编号的赛道地图，Will Pittenger 制作（CC-BY-SA 许可证）</p></figcaption></figure>
 
 ## 如何感受玩家流动
 
@@ -24,7 +24,7 @@ description: 在关卡中移动是怎样的体验
 
 这两个 「关卡」 都服务于相同的核心机制——赛车，但是强调了天差地别的驾驶风格和策略。
 
-<figure><img src="../../../.gitbook/assets/flow(1).png" alt=""><figcaption><p>1965年比利时大奖赛上，斯帕著名的洛鲁日弯道；照片版权所有 LAT Photographic</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f002-cf6019bb75f0.webp" alt=""><figcaption><p>1965年比利时大奖赛上，斯帕著名的洛鲁日弯道；照片版权所有 LAT Photographic</p></figcaption></figure>
 
 以下是一位职业赛车手描述斯帕赛道著名弯道洛鲁日弯道的流动：
 
@@ -36,7 +36,7 @@ description: 在关卡中移动是怎样的体验
 
 在 Dave Johnston 设计的多人地图炽热沙城II里，标志性的「中门」（下图）将玩家引导到一个危险的狭窄之字形转弯处。另一边的对手甚至可以透过薄木门射击。就像洛鲁日弯道一样，你永远不会百分百知道另一边是什么。这比一条笔直开放的道路更令人兴奋。
 
-<figure><img src="../../../.gitbook/assets/flow(2).png" alt=""><figcaption><p>CS1.6 中地图炽热沙城II上著名的「中门」；地图由 Dave Johnston 制作</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f003-aebee724ce23.webp" alt=""><figcaption><p>CS1.6 中地图炽热沙城II上著名的「中门」；地图由 Dave Johnston 制作</p></figcaption></figure>
 
 ## 最佳的玩家流动？
 
@@ -62,7 +62,7 @@ description: 在关卡中移动是怎样的体验
 
 _有关垂直布局的更多信息，请参见_[_垂直布局_](verticality.md)_。_
 
-<figure><img src="../../../.gitbook/assets/flow(3).png" alt=""><figcaption><p>Q3DM17 「最长的院子」 中跳跃垫和传送器轨迹的示意图，作者 Brandon James，《雷神之锤3：竞技场》（1999 年）</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f004-9748779ce248.webp" alt=""><figcaption><p>Q3DM17 「最长的院子」 中跳跃垫和传送器轨迹的示意图，作者 Brandon James，《雷神之锤3：竞技场》（1999 年）</p></figcaption></figure>
 
 ## 如何设计玩家流动
 
@@ -85,7 +85,7 @@ _有关垂直布局的更多信息，请参见_[_垂直布局_](verticality.md)_
 
 在下面的照片里，一个「非官方」的泥路从「官方」的水泥路旁偏离出来。那条非官方的路线就是期望路径。这是玩家真正想要并觉得最自然直观的路线。
 
-<figure><img src="../../../.gitbook/assets/flow(4).png" alt=""><figcaption><p>偏离人行道/横穿草坪的理想路径，由 Duncan Rawlinson 拍摄</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f005-21c87d64972b.webp" alt=""><figcaption><p>偏离人行道/横穿草坪的理想路径，由 Duncan Rawlinson 拍摄</p></figcaption></figure>
 
 {% hint style="info" %}
 有时候现实世界中的建筑师会[把期望路径铺设成官方路径](https://99percentinvisible.org/article/least-resistance-desire-paths-can-lead-better-design/)。在关卡设计中我们也是类似的，观察[游戏测试](../../blockout/playtesting/)然后做出相应调整。
@@ -98,7 +98,7 @@ _有关垂直布局的更多信息，请参见_[_垂直布局_](verticality.md)_
 
 在下面的图例中，玩家必须爬上楼梯来到达出口……
 
-<figure><img src="../../../.gitbook/assets/flow(5).png" alt=""><figcaption><p>图中比较了之字形楼梯（左）和转角楼梯（右）的不同玩家流动；Andrew Yoder 搭建的关卡几何</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f006-afb6682a04db.webp" alt=""><figcaption><p>图中比较了之字形楼梯（左）和转角楼梯（右）的不同玩家流动；Andrew Yoder 搭建的关卡几何</p></figcaption></figure>
 
 玩家的期望路&#x5F84;_（黄色）_&#x76F4;接导向二楼的出&#x53E3;_，_&#x4F46;是实际的玩家流&#x52A8;_（红色）_&#x8FEB;使玩家走上楼梯。
 
@@ -120,7 +120,7 @@ _有关垂直布局的更多信息，请参见_[_垂直布局_](verticality.md)_
 
 _更多关于为单人关卡设计主要路线的内容，参见_[_关键路径_](../critical_path.md)_。_
 
-<figure><img src="../../../.gitbook/assets/flow(6).png" alt=""><figcaption><p>带有标记的关键路径和编号游戏节拍的示例关卡草图</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f007-2f6c619a12f3.webp" alt=""><figcaption><p>带有标记的关键路径和编号游戏节拍的示例关卡草图</p></figcaption></figure>
 
 ### 空间流线
 
@@ -132,7 +132,7 @@ _更多关于为单人关卡设计主要路线的内容，参见_[_关键路径_
 
 _更多关于叙事、寻路引导和多人游戏道路，参见_[_空间流线_](circulation.md)_。_
 
-<figure><img src="../../../.gitbook/assets/flow(7).png" alt=""><figcaption><p>成就预备学院中学的空间流线图，由 Studio Twenty Seven Architecture 设计</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0015-f008-7cbcb9b61239.webp" alt=""><figcaption><p>成就预备学院中学的空间流线图，由 Studio Twenty Seven Architecture 设计</p></figcaption></figure>
 
 ## 总结
 

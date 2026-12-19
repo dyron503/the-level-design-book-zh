@@ -1,0 +1,39 @@
+# How to study a level
+
+Close readings and studies of influential / interesting maps and levels
+
+In a **case study**, an author conducts an analysis of a playable level or location.&#x20;
+
+A good case study identifies design strengths and weaknesses, considers typical player behavior, and compares it to other levels and games. These critical design essays demonstrate how to apply a lot of concepts from the [Process](https://book.leveldesignbook.com/process/overview.md) section of this book.
+
+&#x20;   *For more on our recommended methodology, see* [*Research*](https://book.leveldesignbook.com/process/preproduction/research.md)*.*
+
+{% hint style="warning" %}
+This section is underdeveloped because right now we're focusing on finishing [**Book 1, Process**](https://book.leveldesignbook.com/process/overview.md).
+{% endhint %}
+
+<figure><img src="https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-LtVT8pJjInrrHVCovzy%2Fuploads%2F71IOKqvDrGKYrwOpgaAA%2FLDB_DarkSouls_UndeadBurgDiagram1_path1-2.jpg?alt=media" alt=""><figcaption><p>encounter design analysis of first area in Undead Burg from Dark Souls, see full study: <a href="https://book.leveldesignbook.com/studies/sp/undead-burg.md">Undead Burg (Dark Souls 1)</a></p></figcaption></figure>
+
+## Single player studies
+
+Analysis of various single player maps, usually highlighting [pacing](https://book.leveldesignbook.com/process/preproduction/pacing.md), [storytelling](https://book.leveldesignbook.com/process/env-art/storytelling.md), and [encounter design](https://book.leveldesignbook.com/process/combat/encounter.md).
+
+{% content-ref url="/pages/-MauFMANR47PctM95IOh" %}
+[Single player studies](https://book.leveldesignbook.com/studies/sp.md)
+{% endcontent-ref %}
+
+## Multiplayer studies
+
+Analysis for multiplayer maps and spaces, usually highlighting [layouts](https://book.leveldesignbook.com/process/layout.md), [flow](https://book.leveldesignbook.com/process/layout/flow.md), and [map balance](https://book.leveldesignbook.com/process/combat/balance.md).
+
+{% content-ref url="/pages/-MauFaZuiLDXyBi\_Pw1E" %}
+[Multiplayer studies](https://book.leveldesignbook.com/studies/mp.md)
+{% endcontent-ref %}
+
+## Real world
+
+Analyzing real world ("IRL") locations and structures from a level design perspective.
+
+{% content-ref url="/pages/-MauFicTSloO6TGx7yBm" %}
+[Real world studies](https://book.leveldesignbook.com/studies/irl.md)
+{% endcontent-ref %}

@@ -78,7 +78,7 @@ coverY: 0
 
 不要为流派设计关卡，也不要在从前熟悉的设计模式里梦游。相反，你应该为当下正在进行的实际游戏进行设计！在修改游戏前至少玩上原作几个小时，体验一下其他作者的模组。也可以观看 Youtube 上的游玩画面，注意观察其他玩家如何利用机制和系统。
 
-<figure><img src="../../.gitbook/assets/image (19).png" alt=""><figcaption><p>《超级马力欧 64》 游戏手册中的一页，详细介绍了各种动作和机制</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0004-f001-6c1b19c90ac2.webp" alt=""><figcaption><p>《超级马力欧 64》 游戏手册中的一页，详细介绍了各种动作和机制</p></figcaption></figure>
 
 ## 还没确定机制吗？
 
@@ -88,7 +88,7 @@ coverY: 0
 
 你也许不得不丢弃或者重做关卡，甚至可能多次这样做！没关系的。无需觉得时间和工作被浪费；不妨将其视为有价值的研究。游&#x620F;_&#x5F00;发_ 的开发二字就这么来的 -- 开发意味着需要时间。弄清楚什么是好的关卡和游戏需要时间。
 
-<figure><img src="../../.gitbook/assets/image (20).png" alt=""><figcaption><p>《咚奇刚》 （1981） 的早期设计文件，展示了机制、操控和心流;作者：Shigeru Miyamoto（<a href="https://x.com/forestillusion/status/1443284433268666368/">通过 X</a>）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0004-f002-7d15f9d80973.webp" alt=""><figcaption><p>《咚奇刚》 （1981） 的早期设计文件，展示了机制、操控和心流;作者：Shigeru Miyamoto（<a href="https://x.com/forestillusion/status/1443284433268666368/">通过 X</a>）</p></figcaption></figure>
 
 ## 搭建游乐场风格的测试地图
 
@@ -98,7 +98,7 @@ coverY: 0
 
 _要搭建内部使用的测试关卡，更多信息见_[_关卡体验参数_](../blockout/metrics/)
 
-<figure><img src="../../.gitbook/assets/image (21).png" alt=""><figcaption><p>法国版《塞尔达传说：风之杖》 实际的内部开发者测试地图“K_Test2” 和 “I_TestM”，用于调整关卡体验参数。屏幕截图来自 Dark Linkaël <a href="https://tcrf.net/The_Legend_of_Zelda:_The_Wind_Waker/Unused_Rooms/Page_Two">（通过 tcrf.net）</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0004-f003-bf7b1d14bc46.webp" alt=""><figcaption><p>法国版《塞尔达传说：风之杖》 实际的内部开发者测试地图“K_Test2” 和 “I_TestM”，用于调整关卡体验参数。屏幕截图来自 Dark Linkaël <a href="https://tcrf.net/The_Legend_of_Zelda:_The_Wind_Waker/Unused_Rooms/Page_Two">（通过 tcrf.net）</a></p></figcaption></figure>
 
 ## 名词-动词图表
 
@@ -110,7 +110,7 @@ _要搭建内部使用的测试关卡，更多信息见_[_关卡体验参数_](.
 >
 > \-- Leena van Deventer，[“名词-动词图表”](https://cohost.org/Leena/post/297770-noun-verb-diagrams)
 
-<figure><img src="../../.gitbook/assets/image (22).png" alt=""><figcaption><p>Reuben Games 的 <a href="https://www.deadstaticdrive.com/"><em>Dead Static Drive</em></a> 的核心游戏名词-动词图表，<a href="https://cohost.org/Leena/post/297770-noun-verb-diagrams">通过 Leena van Deventer 的帖子“名词-动词图表”</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0004-f004-1ec060845335.webp" alt=""><figcaption><p>Reuben Games 的 <a href="https://www.deadstaticdrive.com/"><em>Dead Static Drive</em></a> 的核心游戏名词-动词图表，<a href="https://cohost.org/Leena/post/297770-noun-verb-diagrams">通过 Leena van Deventer 的帖子“名词-动词图表”</a></p></figcaption></figure>
 
 ## 体验目标
 
@@ -163,7 +163,7 @@ _「玩家应该享受非线性流程」_ 侧重于抽象结构；这与普通�
 
 用一个精辟的短语或单词为每个支柱命名利于具象化宏观设计目标。例如， 索尼圣莫妮卡工作室的《战神》（2018）的内部设计支柱是战斗、父子关系和探索（见下文）。
 
-<figure><img src="../../.gitbook/assets/image (23).png" alt=""><figcaption><p>《战神》（2018）的核心体验目标/“支柱”，由索尼互动娱乐圣莫妮卡工作室呈现</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0004-f005-dea1331513dd.webp" alt=""><figcaption><p>《战神》（2018）的核心体验目标/“支柱”，由索尼互动娱乐圣莫妮卡工作室呈现</p></figcaption></figure>
 
 这是一款 3A 预算的游戏，因此体验目标中还涉及了 「光学【动作捕捉】高保真度」 等制作价值目标。
 

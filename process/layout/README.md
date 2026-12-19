@@ -18,13 +18,13 @@ coverY: 0
 
 任何有效传达核心设计的图像都可称为「好的关卡草图」。
 
-<figure><img src="../../.gitbook/assets/layout-1.png" alt=""><figcaption><p>哪种关卡草图绘制风格对你来说最高效？你自己决定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f001-a311d3bdfdb4.webp" alt=""><figcaption><p>哪种关卡草图绘制风格对你来说最高效？你自己决定</p></figcaption></figure>
 
 {% hint style="info" %}
 但请记住：_计划不是万能药_。**关卡草图不能告诉你关卡是否成立**，只有[关卡白盒](../blockout/)和[测试](../blockout/playtesting/)可以开始回答这个问题。**关卡草图不是关卡**，玩家永远玩不到你的草图。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/layout-2.png" alt=""><figcaption><p>一位开发者正在参考 DMA Design 为《侠盗猎车手1》（1996年）设计的纸质世界地图草图，照片来自 Steve Hammond（<a href="https://twitter.com/snap2grid/status/1597157105726853121">图来自 X</a>）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f002-a34325827329.webp" alt=""><figcaption><p>一位开发者正在参考 DMA Design 为《侠盗猎车手1》（1996年）设计的纸质世界地图草图，照片来自 Steve Hammond（<a href="https://twitter.com/snap2grid/status/1597157105726853121">图来自 X</a>）</p></figcaption></figure>
 
 ## 关卡草图相关概念
 
@@ -43,7 +43,7 @@ coverY: 0
   * 简化你思考关卡草图的方式。
   * 共享的设计词汇可以帮助您学习其他关卡并进行沟通。
 
-<figure><img src="../../.gitbook/assets/layout-3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f003-6b50f2969d09.webp" alt=""><figcaption></figcaption></figure>
 
 ## 如何设计一个关卡草图
 
@@ -59,7 +59,7 @@ coverY: 0
 
 对于大型团队项目，尝试在共享白板上一起完成所有这些步骤。
 
-<figure><img src="../../.gitbook/assets/layout-4.png" alt=""><figcaption><p>从抽象网格（左）到平面图（右）的迭代绘制，来自 Francis Ching 《Architectural Graphics》</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f004-d00a05ce881a.webp" alt=""><figcaption><p>从抽象网格（左）到平面图（右）的迭代绘制，来自 Francis Ching 《Architectural Graphics》</p></figcaption></figure>
 
 ### 1. 前期制作计划
 
@@ -69,7 +69,7 @@ coverY: 0
 
 你可以写出具体的体验目标（比如「在科幻风格下水道里用五分钟教会玩家如何二段跳」）或者更加抽象的（比如「感到和自然合而为一」）。但是更具体的体验目标 = 更好设计。
 
-<figure><img src="../../.gitbook/assets/layout-5.png" alt=""><figcaption><p>顽皮狗规划《最后生还者》（2012年）的节拍板，来自伦敦的维多利亚和阿尔伯特博物馆的“电子游戏”区域</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0003-f002-111ba27bf1a5.webp" alt=""><figcaption><p>顽皮狗规划《最后生还者》（2012年）的节拍板，来自伦敦的维多利亚和阿尔伯特博物馆的“电子游戏”区域</p></figcaption></figure>
 
 一旦你有了一些目标，你就可以规划具体事件和活动的序列——[节奏](../pre_production/pacing.md)，帮助你实现体验目标。
 
@@ -92,7 +92,7 @@ a. 绘制一&#x4E2A;_&#x7B80;单的小示意图_（**缩略图**）\
 
 或者你可以**凭感觉**画一些形状，稍后再整理出来。关键是要开始用视觉思考，不要有压力。如果你不喜欢某个设计构想，没关系，你可以随便再画一个。
 
-<figure><img src="../../.gitbook/assets/layout-6.png" alt=""><figcaption><p>《101 Things I Learned in Architecture School》，Matthew Frederic 著</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f006-5bd09303b385.webp" alt=""><figcaption><p>《101 Things I Learned in Architecture School》，Matthew Frederic 著</p></figcaption></figure>
 
 #### 关于设计构想缩略图的建议
 
@@ -114,7 +114,7 @@ a. 把设计构想的每个部分画成一个**气泡**\
 
 请看下面的气泡图示例。哪些空间需要和客厅相连，为什么？为什么卫生间在这里？卧室在哪里？如果有人无法使用楼梯，ta 将如何生活在这个房子里？
 
-<figure><img src="../../.gitbook/assets/layout-7.png" alt=""><figcaption><p>芝加哥 F10 住宅的气泡图示例，摘自 Masengarb 等人的《The Architecture Handbook: A Student Guide to Understanding Buildings》</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f007-3ad0113227de.webp" alt=""><figcaption><p>芝加哥 F10 住宅的气泡图示例，摘自 Masengarb 等人的《The Architecture Handbook: A Student Guide to Understanding Buildings》</p></figcaption></figure>
 
 #### 关于气泡图的建议
 
@@ -123,7 +123,7 @@ a. 把设计构想的每个部分画成一个**气泡**\
 * \*\*糟糕的气泡图也是有益处的\*\*那说明了你及早发现了设计问题，你可以再画另一个，尝试不同的布局。
 *
 
-    <figure><img src="../../.gitbook/assets/criticalpath-4.png" alt=""><figcaption><p>《死亡循环》（2021）地图「复杂区」的关卡草图，由 Sylvain Menguy 设计，来自 SylvainMenguy.com。</p></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/p0014-f008-f39cd99e21d4.webp" alt=""><figcaption><p>《死亡循环》（2021）地图「复杂区」的关卡草图，由 Sylvain Menguy 设计，来自 SylvainMenguy.com。</p></figcaption></figure>
 * \*\*你可以偏离设计构想。\*\*设计构想的目的是帮助你开始画气泡。如果它不再对你有帮助，那就不要用它。
 
 ### 4. 平面图
@@ -136,7 +136,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 
 在下面的图示中，注意 Ching 如何使用各种线型、线重、阴影和色调模式来区分平面图的各个部分。Ching 加粗加重了墙体，但是使用了更细的线来标记楼梯和房子的区域，使用更淡的线条表示旋转门的弧线。
 
-<figure><img src="../../.gitbook/assets/layout-8.png" alt=""><figcaption><p>《Architectural Graphics》（第六版）中的各种平面图绘制技法，Francis D. K. Ching 著</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f009-18d8a6bc578e.webp" alt=""><figcaption><p>《Architectural Graphics》（第六版）中的各种平面图绘制技法，Francis D. K. Ching 著</p></figcaption></figure>
 
 #### 关于绘制平面图的建议
 
@@ -158,11 +158,11 @@ a. 想象用一个假想的水平切面穿过建筑\
 * \*\*区域。\*\*标记主要区域和地标。对于多人竞技地图，考虑可能的[「标注」](https://steamcommunity.com/sharedfiles/filedetails/?id=157442340)。
 * \*\*游戏物体。\*\*标记重要的目标、NPC、物品、陷阱等和玩家体验息息相关的。但是不要用太多东西把画弄得杂乱。
 
-<figure><img src="../../.gitbook/assets/layout-9.png" alt=""><figcaption><p>请注意，在这张由 Eric Kirchmer 绘制的《半衰期2》中的「诺瓦矿场」的等距关卡草图中，有大量的玩法标记，来自艺术设定集《Half-Life 2: Rasing The Bar》</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f010-2499ce16f181.webp" alt=""><figcaption><p>请注意，在这张由 Eric Kirchmer 绘制的《半衰期2》中的「诺瓦矿场」的等距关卡草图中，有大量的玩法标记，来自艺术设定集《Half-Life 2: Rasing The Bar》</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/layout-10.png" alt=""><figcaption><p>注意在这张《传送门2》中一个谜题的等距关卡草图中的玩家流动箭头，来自 Game Informer，2010年3月</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f011-6c807a2d9cc9.webp" alt=""><figcaption><p>注意在这张《传送门2》中一个谜题的等距关卡草图中的玩家流动箭头，来自 Game Informer，2010年3月</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/layout-11.png" alt=""><figcaption><p>带有等距关卡草图和节奏大纲的真实 Valve 内部白板，用于规划《半衰期2》的第二章......然而，请注意，这张图和最终的游戏有所不同；由 Phil Co 拍摄（<a href="https://www.interlopers.net/articles/phil-co-interview">来自 Interloper.net</a>）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f012-b3e4f869cfbf.webp" alt=""><figcaption><p>带有等距关卡草图和节奏大纲的真实 Valve 内部白板，用于规划《半衰期2》的第二章......然而，请注意，这张图和最终的游戏有所不同；由 Phil Co 拍摄（<a href="https://www.interlopers.net/articles/phil-co-interview">来自 Interloper.net</a>）</p></figcaption></figure>
 
 ## 关卡草图例子
 
@@ -174,7 +174,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 * [类型学](typology/)：以地面战斗场为基础，旁边有狭窄的走道和监狱牢房，常常设有围栏/门
 * [遭遇战](../combat/encounter.md)：分块、分房间设计，每个区域有一个中心概念，给蚁狮 vs. 联邦军的遭遇战增添新的变化
 
-<figure><img src="../../.gitbook/assets/layout-12.png" alt=""><figcaption><p>恶魔岛的地图（左）和诺瓦矿场的监房区域气泡图（右），来自艺术设定集 《Half-Life 2: Raising The Bar》</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f013-0ea4e6431c09.webp" alt=""><figcaption><p>恶魔岛的地图（左）和诺瓦矿场的监房区域气泡图（右），来自艺术设定集 《Half-Life 2: Raising The Bar》</p></figcaption></figure>
 
 注意诺瓦矿场的规划（上方，右边）是一个相对简单的关卡草图，标记了区域和玩家会怎样通过它们。它忽略了每个建筑中的单个房间和走廊。这是针对一组关卡而非单一关卡的关卡草图。它和气泡图差不多，侧重于每个区域的占地面积及其连通性。
 
@@ -182,13 +182,13 @@ a. 想象用一个假想的水平切面穿过建筑\
 
 注意在所有这些等距关卡草图中大量的玩法标记：玩家开始位置、关键路径箭头和大量用于辅助想象玩家体验的文本标签。
 
-<figure><img src="../../.gitbook/assets/layout-13.png" alt=""><figcaption><p>各种诺瓦矿场遭遇战的等距关卡草图，来自艺术设定集《Half-Life 2: Raising The Bar》</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f014-be3fd0bffaac.webp" alt=""><figcaption><p>各种诺瓦矿场遭遇战的等距关卡草图，来自艺术设定集《Half-Life 2: Raising The Bar》</p></figcaption></figure>
 
 ### 雷神之锤1的「未命名关卡」，作者 Andrew Yoder
 
 在他的雷神之锤单人关卡中，设计师 Andrew Yoder 迭代了数次一个包含在房间中央的多个悬挂笼子的大场面遭遇战。在这里，Yoder 在关卡草图和关卡白盒之间反复流畅地切换，有时废弃一整个房间并画关卡草图重新设计。这里是[他的一些笔记](https://twitter.com/Mclogenog/status/1248992822725926912)：
 
-<figure><img src="../../.gitbook/assets/layout-14.png" alt=""><figcaption><p>带有透视图的关卡草图（纸面墨水作图），由 Andrew Yoder 提供</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f015-022f3dc3c807.webp" alt=""><figcaption><p>带有透视图的关卡草图（纸面墨水作图），由 Andrew Yoder 提供</p></figcaption></figure>
 
 > 我的设计流程是不断地迭代，这意味着时常返回到规划阶段。【...】有时我花了一个小时迭代一个区域然后突然就成了。其他时候，我花同样的一个小时，结果可能最好是把它暂时搁置，尝试其他东西。【...】那我是怎么判断（关卡好坏）的呢？从我过去搭建类似的关卡的经验中产生了直觉，还有一些模式可以检查：玩家知道目标吗？他们能否预见解决方案并为之规划？
 
@@ -196,7 +196,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 
 各种各样的草图和丰富的标记帮助 Yoder 传达他的设计意图。绘制关卡草图的过程帮助 Yoder 表达设计问题。
 
-<figure><img src="../../.gitbook/assets/layout-20.png" alt=""><figcaption><p>由此产生的《雷神之锤1》中悬挂笼子区域的关卡白盒截图，由 Andrew Yoder 提供</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f016-edd0704d8a5a.webp" alt=""><figcaption><p>由此产生的《雷神之锤1》中悬挂笼子区域的关卡白盒截图，由 Andrew Yoder 提供</p></figcaption></figure>
 
 ### 《看门狗2》（育碧）的「自动操控 - 电视台」，作者 luliu-Cosmin Oniscu
 
@@ -204,7 +204,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 
 在他的帖子[「看门狗2 - 自动操控 - 关卡设计回顾」](https://medium.com/@iuliu.cosmin.oniscu/watch-dogs-2-automata-a-level-design-retrospective-dcb82040e454)里，附上了带有大量玩法标记和最简建筑结构的关卡草图：
 
-<figure><img src="../../.gitbook/assets/layout-15.png" alt=""><figcaption><p>《看门狗2》的任务「自动操控」中 WKZ 站的关卡草图，由设计师 Iuliu-Cosmin Oniscu 绘制</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f017-3f4c6eddff14.webp" alt=""><figcaption><p>《看门狗2》的任务「自动操控」中 WKZ 站的关卡草图，由设计师 Iuliu-Cosmin Oniscu 绘制</p></figcaption></figure>
 
 一些设计师的笔记和设计意图：
 
@@ -220,7 +220,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 
 从这我们可以学到：**不要用非必要的元素来弄乱你的关卡草图。**
 
-<figure><img src="../../.gitbook/assets/layout-16.png" alt=""><figcaption><p>玩家视角中完成版的 WKZ 大厅，《看门狗2》中的任务「自动操控」，由 Iuliu-Cosmin Oniscu 设计</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f018-456912f30bca.webp" alt=""><figcaption><p>玩家视角中完成版的 WKZ 大厅，《看门狗2》中的任务「自动操控」，由 Iuliu-Cosmin Oniscu 设计</p></figcaption></figure>
 
 ### 《军团要塞：经典》（Valve）中的「战争路线」，作者 Robin Walker 等人
 
@@ -230,7 +230,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 * [平衡性](../combat/map_balance.md)：对称地图，所有 9 个职业必须都有用武之地，每个控制点都能进进攻和防御
 * [类型学](typology/)：串珠项链，一条长长的盘绕走廊上分布着每个控制点的战斗场地
 
-<figure><img src="../../.gitbook/assets/layout-17.png" alt=""><figcaption><p>对比最初的计划和最后的关卡布局；《军团要塞：经典》中「战争路线」的图片</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f019-48dfa874b222.webp" alt=""><figcaption><p>对比最初的计划和最后的关卡布局；《军团要塞：经典》中「战争路线」的图片</p></figcaption></figure>
 
 在《半衰期2》的艺术设定集《Raising The Bar》里，Walker 详细地描述了他们的设计流程和关卡草图如何融入他们的协作多人关卡设计工作流。
 
@@ -242,7 +242,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 
 另请注意，这幅图只显示了地图的一半，地图在中央的桥处镜像对称。因为他们已经决定了地图布局会是对称的，所以没有必要画出整个地图。**因此，设计约束会影响你绘制关卡草图的方式。**
 
-<figure><img src="../../.gitbook/assets/layout-18.png" alt=""><figcaption><p>中央桥梁战斗场地，从蓝队的狙击手壁架向南看；来自《军团要塞：经典》「战争路线」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f020-50fe02e84489.webp" alt=""><figcaption><p>中央桥梁战斗场地，从蓝队的狙击手壁架向南看；来自《军团要塞：经典》「战争路线」</p></figcaption></figure>
 
 ## 反对关卡草图？
 
@@ -261,7 +261,7 @@ a. 想象用一个假想的水平切面穿过建筑\
 >
 > —— 《超级玛利欧64》攻略指南上的采访（来自 [shmuplations.com](https://shmuplations.com/mario64/)）
 
-<figure><img src="../../.gitbook/assets/layout-19.png" alt=""><figcaption><p>上面印有《超级马里奥64》「<a href="https://www.mariowiki.com/Bob-omb_Battlefield">炸弹王国</a>」关卡的立体黏土模型的杂志扫描件；这看上去像是预先规划好的关卡吗？因为这就不是！...来自《超级马里奥64完整清晰指南》（来自 <a href="https://shmuplations.com/mario64/">shmuplations.com</a>）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0014-f021-00b32470c817.webp" alt=""><figcaption><p>上面印有《超级马里奥64》「<a href="https://www.mariowiki.com/Bob-omb_Battlefield">炸弹王国</a>」关卡的立体黏土模型的杂志扫描件；这看上去像是预先规划好的关卡吗？因为这就不是！...来自《超级马里奥64完整清晰指南》（来自 <a href="https://shmuplations.com/mario64/">shmuplations.com</a>）</p></figcaption></figure>
 
 {% hint style="info" %}
 **反-反关卡草图？**

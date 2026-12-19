@@ -1,0 +1,9 @@
+# (STUB) Las Vegas (Nevada, USA)
+
+critical level design primer on the city that game design built
+
+{% hint style="info" %}
+This is a stub to remind myself to fill this in later
+{% endhint %}
+
+TODO: summarize Learning From Las Vegas

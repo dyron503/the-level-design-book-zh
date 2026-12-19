@@ -21,7 +21,7 @@ coverY: 0
 * **信息**：在恰当时机，告诉玩家某些信息；
 * **情感强度**：玩家在某些时候集中注意力，另一些时候休息并静下心来。
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>用于 《风之旅人》 (2012) 的精美节奏/绘图图表，摘自 GDC 2013 上的“Designing Journey”演讲</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f001-5150cfbbf1a5.webp" alt=""><figcaption><p>用于 《风之旅人》 (2012) 的精美节奏/绘图图表，摘自 GDC 2013 上的“Designing Journey”演讲</p></figcaption></figure>
 
 ## 节拍和变化
 
@@ -47,7 +47,7 @@ coverY: 0
   * 最终 Boss 摧毁出口，玩家无路可退
   * 玩家能够自行创造出口
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>强调音乐理论中的不同节拍（韵律、节奏、切分音、预期），摘自 Jack Perricone 的 <em>Melody in Songwriting</em></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f002-4d5aa172639b.webp" alt=""><figcaption><p>强调音乐理论中的不同节拍（韵律、节奏、切分音、预期），摘自 Jack Perricone 的 <em>Melody in Songwriting</em></p></figcaption></figure>
 
 ## 大场面
 
@@ -61,9 +61,9 @@ coverY: 0
 
 电影或游戏里任何重要、令人难忘或者昂贵的场景都可能是大场面。
 
-<figure><img src="../../.gitbook/assets/image (24).png" alt=""><figcaption><p>动作片 《黑客帝国》 (1999) 中难忘的大堂枪战场面剧照</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f003-f8e50a67a72e.webp" alt=""><figcaption><p>动作片 《黑客帝国》 (1999) 中难忘的大堂枪战场面剧照</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (25).png" alt=""><figcaption><p>电影《低俗小说》（1994）中令人难忘的舞蹈场面剧照</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f004-ccbb6730b9fc.webp" alt=""><figcaption><p>电影《低俗小说》（1994）中令人难忘的舞蹈场面剧照</p></figcaption></figure>
 
 回到游戏中，大场面通常：
 
@@ -96,7 +96,7 @@ TODO：在完成翻译后，将地标二字链接到[场景美术](../environmen
 
 第一人称解谜游戏 _Portal_（2007）的原型仅为一系列独立谜题，在策划选择 （2007）的原型仅为一系列独立谜题，在策划选择了最喜欢的那些并编排后才成为一连串关卡。每个房间的介绍牌子上都显示了一系列谜题元素图标，它们正是 「堆积节拍」 工作流的产物。
 
-<figure><img src="../../.gitbook/assets/image (26).png" alt=""><figcaption><p><em>Portal</em> 1 关卡中的屏幕截图，展板上的图标显示了谜题中的不同元素</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f005-91bad3746139.webp" alt=""><figcaption><p><em>Portal</em> 1 关卡中的屏幕截图，展板上的图标显示了谜题中的不同元素</p></figcaption></figure>
 
 ## 3节拍模式：教学、测试、扭曲
 
@@ -144,13 +144,13 @@ _详细信息见_[_关键路径_](../layout/critical_path.md)
 * 一些免费在线白板工具：[Trello](https://trello.com/) 、 [Notion](https://www.notion.so/) 、 [Miro](https://miro.com/) 、 [Codecks](https://www.codecks.io/)；
 * 理想情况下使用实体白板。
 
-<figure><img src="../../.gitbook/assets/image (27).png" alt=""><figcaption><p><a href="https://youtu.be/6iTBqcBv5QA?t=3160">Rob Meyer 的“Reckoning With Fate: Combat Design at the Scale of Ragnarok”中的“Early Planning and the Shared Healthbar”</a>幻灯片（来自 YouTube）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f006-77bff53b67f8.webp" alt=""><figcaption><p><a href="https://youtu.be/6iTBqcBv5QA?t=3160">Rob Meyer 的“Reckoning With Fate: Combat Design at the Scale of Ragnarok”中的“Early Planning and the Shared Healthbar”</a>幻灯片（来自 YouTube）</p></figcaption></figure>
 
 节拍表为了适应不同的设计内容和用途，有多种形式。对于动作角色扮演游戏 《战神：诸神黄昏》（2022），主战斗策划 Rob Meyer 编写了如上图所示的 「Boss 流程」 文档，在里面概述 Boss 战场景关键元素和设计原理，帮助他的重度系统战斗概念原型获得批准。
 
 在 《最后生还者》（2013）中，顽皮狗的策划重新安排了整个游戏中的关卡、叙事时刻和主题。下面的 「节拍板」 辅助他们规划了最终游戏节奏。（它和图片上显示的早期计划有很大区别）
 
-<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption><p>内部钉板，用于规划  《最后生还者》（2013，顽皮狗）。来自 V&#x26;A Videogames</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0003-f002-111ba27bf1a5.webp" alt=""><figcaption><p>内部钉板，用于规划  《最后生还者》（2013，顽皮狗）。来自 V&#x26;A Videogames</p></figcaption></figure>
 
 ## 流程图
 
@@ -163,7 +163,7 @@ _详细信息见_[_关键路径_](../layout/critical_path.md)
 * 根据节拍类型，涂上不同颜色；
 * 将一个大流程图分解为几个较小的。
 
-<figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption><p>《耻辱》 中隐形 Boss 遭遇战的流程图设计文档，作者：Dana Nightingale</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f008-0859bd83113c.webp" alt=""><figcaption><p>《耻辱》 中隐形 Boss 遭遇战的流程图设计文档，作者：Dana Nightingale</p></figcaption></figure>
 
 ## 图表
 
@@ -178,7 +178,7 @@ _详细信息见_[_关键路径_](../layout/critical_path.md)
 
 《半衰期》 和 《求生之路》 都是动作射击游戏，因此设计者专注于**体验强度**。下图的 X 轴（水平）绘制以分钟计算的游玩时间；Y 轴（垂直）绘制了以0-100%、0-5 或 0-10为上下限的体验强度：
 
-<figure><img src="../../.gitbook/assets/image (35).png" alt=""><figcaption><p>《半衰期 2：第二章》 中白森林地图旅馆遭遇战的体验强度图，来自 GDC China 2014</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f009-3d1ecfa43fdf.webp" alt=""><figcaption><p>《半衰期 2：第二章》 中白森林地图旅馆遭遇战的体验强度图，来自 GDC China 2014</p></figcaption></figure>
 
 读者可能会好奇 「五分为满，体验强度四分」 的含义。需要解释一下，体验强度分数仅仅是体验和观察游戏测试中按直觉打分的结果，并不需要如自然科学般严谨。
 
@@ -186,7 +186,7 @@ _详细信息见_[_关键路径_](../layout/critical_path.md)
 
 比如说，重要角色死亡情节有很高的情感体验强度，但它可能无需玩家操作，难度极低。某种意义上讲，我们可将体验强度理解&#x4E3A;_&#x60AC;念_ 大小、玩家&#x7684;_&#x98CE;险_ 或游戏体验的沉&#x6D78;_&#x5EA6;_。
 
-<figure><img src="../../.gitbook/assets/image (36).png" alt=""><figcaption><p>thatgamecompany 的 《风之旅人》 (2012) 内部电子表格，来自 V&#x26;A Videogames (2018)...注意描述体验目标的不同行和顶部的体验强度条</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f010-bed680522502.webp" alt=""><figcaption><p>thatgamecompany 的 《风之旅人》 (2012) 内部电子表格，来自 V&#x26;A Videogames (2018)...注意描述体验目标的不同行和顶部的体验强度条</p></figcaption></figure>
 
 ## 节奏设计建议
 
@@ -208,7 +208,7 @@ Thatgamecompany 非常喜欢约瑟夫·坎伯 (Joseph Campbell) 的 [《英雄�
 * _Portal_ 和 _Portal_ 2 中的最终谜题都有显而易见的解法，绝对算不上最困难那类谜题；
 * 《半衰期2》 的最终关卡是低压力、玩家极度强势的不平衡战斗，反派只是在独白中讲述不可避免的失败。
 
-<figure><img src="../../.gitbook/assets/image (37).png" alt=""><figcaption><p>StoryboardThat 绘制的典型五幕情节结构图...纵轴更好地理解是 「悬念」 而非 「强度」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f011-09a955e8bc48.webp" alt=""><figcaption><p>StoryboardThat 绘制的典型五幕情节结构图...纵轴更好地理解是 「悬念」 而非 「强度」</p></figcaption></figure>
 
 经典叙事理论很实用，但请注意：
 
@@ -223,7 +223,7 @@ Thatgamecompany 非常喜欢约瑟夫·坎伯 (Joseph Campbell) 的 [《英雄�
 
 在 《反恐精英》、《军团要塞》 和 《守望先锋》 等团队竞技游戏中，关卡策划得仔细调整重生区域和阻塞点之间的行进时间。如果一方能够不公平地抢先进入阻塞点，地图玩起来就会给人感觉不大平衡。在多人游戏中，节奏更多由地图中[玩家流动](../layout/flow/)、草图[布局](../layout/)和[关卡体验参数](../blockout/metrics/)直接作用。
 
-<figure><img src="../../.gitbook/assets/image (38).png" alt=""><figcaption><p>多人游戏地图（例如《英雄联盟》（左）炙热沙城II（右））的大部分节奏很大程度上取决于行进时间、布局和流程</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f012-55cd8b207593.webp" alt=""><figcaption><p>多人游戏地图（例如《英雄联盟》（左）炙热沙城II（右））的大部分节奏很大程度上取决于行进时间、布局和流程</p></figcaption></figure>
 
 ## 开放世界/非线性游戏节奏设计
 
@@ -231,7 +231,7 @@ Thatgamecompany 非常喜欢约瑟夫·坎伯 (Joseph Campbell) 的 [《英雄�
 
 开放世界潜行游戏 《刺客信条》 的关卡策划构建了白盒，在上面叠加同心圆用以指示任务规划。随着玩家接近目标，每个阶段/部分的面积会进一步细分，更加密集。玩家每次解决敌人的一层防御后，下一个环节的挑战和风险都会升级。
 
-<figure><img src="../../.gitbook/assets/image (39).png" alt=""><figcaption><p>Phillippe Bergeron 为 《刺客信条》 绘制的开放世界任务图，绿色为安全观察区，红色为高安全性目标区域：<em>Level Design Workshop: 360 Approach for Open World Mission Design，</em>GDC 2016</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0005-f013-e9e1e3fa31fc.webp" alt=""><figcaption><p>Phillippe Bergeron 为 《刺客信条》 绘制的开放世界任务图，绿色为安全观察区，红色为高安全性目标区域：<em>Level Design Workshop: 360 Approach for Open World Mission Design，</em>GDC 2016</p></figcaption></figure>
 
 ## 不必时时规划
 

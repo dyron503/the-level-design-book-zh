@@ -18,7 +18,7 @@ description: 区域之间是如何连通的，地图的「连通性」
 
 这其中的许多考虑通常不直接适用于关卡设计。与不幸的现实世界建筑师不同，我们可以设计虚拟建筑，无需对建筑规范、条例和热力学有任何顾虑。不过，这些词和概念仍然有用。
 
-<figure><img src="../../../.gitbook/assets/circulation-1.png" alt=""><figcaption><p>成就预备学院中学的空间流线图，由 Studio Twenty Seven Architecture 设计</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0016-f001-d95afe920100.webp" alt=""><figcaption><p>成就预备学院中学的空间流线图，由 Studio Twenty Seven Architecture 设计</p></figcaption></figure>
 
 在关卡设计里，至少有还有两种不同类型的空间流线：
 
@@ -39,7 +39,7 @@ description: 区域之间是如何连通的，地图的「连通性」
 
 当设计探索类游戏 _Gone Home (2013)_ 时，The Fullbright Company 选择了一个豪宅作为主题，因为现代郊区的房子围绕着一个中心房间进行连接，但是豪宅会形成不同的深入分支。把豪宅作为主题，能够满足他们想要的辐射型[建筑类型](../typology/)，帮助他们在其中讲述想要的故事。
 
-<figure><img src="../../../.gitbook/assets/circulation-2.png" alt=""><figcaption><p>标注有绿色关键路径的 Gone Home (2013) 关卡草图；摘自 Steve Gaynor 和 Kate Craig 的「Gone Home 的关卡设计」，GDC 2015</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0016-f002-8e2c71a28d9a.webp" alt=""><figcaption><p>标注有绿色关键路径的 Gone Home (2013) 关卡草图；摘自 Steve Gaynor 和 Kate Craig 的「Gone Home 的关卡设计」，GDC 2015</p></figcaption></figure>
 
 Gone Home 关键路径的前半部分从 「前门廊」（中间下方）开始，到地下室（左上角）结束，同时经常走回头路，这产生了自由探索的感觉，支撑了 Gone Home 有关调查空荡豪宅的体验目标。
 
@@ -71,13 +71,13 @@ _更多关于玩家寻路的内容，见_[_寻路引导_](../../blockout/wayfind
 
 《军团要塞2》和《守望先锋》等基于小队的多人游戏的推车地图将玩法和冲突集中在一条蜿蜒环绕整个地图的单路上。攻击方必须靠近小车来向前推动它，防守方则需要防止小车到达路的末尾。推车路径被明显地标注出来，以便玩家可以轻松配合（或准备伏击）。有些时候还有额外的半条路和后巷来帮助进攻方突破防守。
 
-<figure><img src="../../../.gitbook/assets/circulation-3.png" alt=""><figcaption><p>《军团要塞2》推车地图「恶水盆地」中的单路类型</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0016-f003-767e4b20e9d6.webp" alt=""><figcaption><p>《军团要塞2》推车地图「恶水盆地」中的单路类型</p></figcaption></figure>
 
 ### 三路
 
 路在关于占点的竞技多人游戏中也很常见，比如在《英雄联盟》等 MOBA 游戏中，或者在《使命召唤》和《反恐精英》等军事射击游戏中。这些游戏的地图通常使用一种**三路**模式，即三条双向的关键路径，偶尔形成分支和与小路交叉。（在 MOBA 游戏中，所有较小的间隙道路/次要空间流动统称为野区。）
 
-<figure><img src="../../../.gitbook/assets/circulation-4.png" alt=""><figcaption><p>召唤师峡谷（《英雄联盟》）和炙热沙城II（《反恐精英：全球攻势》）中的三路类型</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/p0016-f004-7d05725680fa.webp" alt=""><figcaption><p>召唤师峡谷（《英雄联盟》）和炙热沙城II（《反恐精英：全球攻势》）中的三路类型</p></figcaption></figure>
 
 如果对手在一条路上阻挡前进，那么其他玩家可以尝试从另一条路前进来绕过他们。或者，如果一个玩家想要完全避免冲突，那么 ta 可以避开主要路线，在野区发育。
 

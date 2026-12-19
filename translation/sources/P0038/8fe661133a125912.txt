@@ -1,0 +1,41 @@
+# Three point lighting
+
+Photographic / cinematic lighting theory with three light types
+
+**Three point lighting** is lighting design theory used in film, theater, and photography, with three different types of lights:&#x20;
+
+(1) **Key light** is the main dominant light source that illuminates most of the subject or area. In most levels, this is usually a directional light (sunlight) or a bright powerful spotlight with high falloff constant (like a floodlight). Task light.
+
+(2) **Fill light** brightens darker areas to avoid plunging everything into shadow. To fill a game level, we usually use ambient light and (many) invisible soft dim point lights floating in the middle of the room, but wide-angled dim spotlights are also useful when you want to direct the fill and, for example, avoid any fill splashing onto the ceiling. Ambient light, wash.
+
+(3) **Rim light** highlights edges to pop the foreground from the background. Accent light.
+
+![](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-M5rlFmncyIXoXRqtvCg%2F-M5rldK_iJOJoPaT8y43%2Fimage.png?alt=media)
+
+*(And in portrait photography, sometimes a fourth **background light** brightens up the backdrop to smooth out awkward shadows from the key and fill.)*
+
+Notice how the key light and fill light in this example are roughly perpendicular to each other, while the rim/back light is behind the subject. Pay special attention to the light positions and directions! **The light source placement, relative to other lights, determines their function.**
+
+![](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-M5rlFmncyIXoXRqtvCg%2F-M5rlaC0MUadbCSg1V6u%2Fimage.png?alt=media)
+
+However, the big problem with using three point for games is that it assumes you have complete control over the camera. What if the player controls the camera?&#x20;
+
+Three point light types depend on the light's orientation relative to the camera -- a rim light is a rim light because it grazes the subject, but if you approach from a different angle, now there's no more rimming action -- now the rim light is a key light! If it looks like a dim shadowy silhouette from the front, it'll glow like a deer in headlights from the back. The light placement matters, but the camera placement matters too.
+
+So in order to use three point theory effectively in games with free movement and a free camera, you need to predict how the player will utilize both.
+
+In a first person game, that means knowing roughly where the player will be walking and looking. Fortunately, we already have a tool to constrain the player's movement and rotation: it's your level layout! If you frame a subject a certain way, or limit an approach to a certain direction, then you can place lights for that perspective. **Your** [**layout**](https://book.leveldesignbook.com/process/layout.md) **is a lighting tool.**
+
+![](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-M5rlFmncyIXoXRqtvCg%2F-M5rljQiOAZYT4u23XSA%2Fimage.png?alt=media)
+
+### Cinematic lighting
+
+The most common use of three point lighting in games is for **lighting characters in cinematics / cutscenes.** Because you have more camera control in a cutscene, you should draw upon more filmic lighting techniques -- because you're basically making a movie.
+
+TODO: summarize text from these cinematic lighting cheat sheets by Derek L. Brand, senior concept artist on Psychonauts 2 at Double Fine <https://twitter.com/DerekLBrand/status/1440089196467609608>
+
+![lighting characters with key lights, internal documentation used for Psychonauts 2 by Derek L. Brand https://twitter.com/DerekLBrand/status/1440089196467609608 ](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mk6R8h09gAalQRyIOXT%2F-Mk6RvVsxbLNWd_T9hjc%2FLDB_Psychonauts2_Lighting1_DerekBrand.jpg?alt=media)
+
+![lighting characters with fill lights, internal documentation used for Psychonauts 2 by Derek L. Brand https://twitter.com/DerekLBrand/status/1440089196467609608 ](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mk6R8h09gAalQRyIOXT%2F-Mk6S08Y-1L7vPDGVpCA%2FLDB_Psychonauts2_Lighting2_DerekBrand.jpg?alt=media)
+
+![lighting via exposure and value analysis, internal documentation used for Psychonauts 2 by Derek L. Brand https://twitter.com/DerekLBrand/status/1440089196467609608 ](https://1666186240-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-LtVT8pJjInrrHVCovzy%2F-Mk6R8h09gAalQRyIOXT%2F-Mk6S5Yuc4ohVDq5LUzY%2FLDB_Psychonauts2_Lighting3_DerekBrand.jpg?alt=media)

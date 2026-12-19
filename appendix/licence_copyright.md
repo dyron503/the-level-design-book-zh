@@ -18,7 +18,7 @@ _书籍推荐列表见_[_推荐书籍_](resources/books.md)
 
 本在线图书中所有**未署名的文本**特此根据[知识共享署名-非商业性使用-相同方式共享 4.0 国际 （CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可获得许可。
 
-<div align="left"><figure><img src="../.gitbook/assets/image (47).png" alt=""><figcaption></figcaption></figure></div>
+<div align="left"><figure><img src="../.gitbook/assets/p0002-f008-86b6691da778.webp" alt=""><figcaption></figcaption></figure></div>
 
 在下列限制下，你可以出版或分发本书/本书的全部或部分翻译：
 

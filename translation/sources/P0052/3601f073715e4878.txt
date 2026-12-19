@@ -1,0 +1,5 @@
+# Structural engineering primer
+
+TODO: summarize some bits from Why Buildings Stand Up
+
+Game example: <https://tf2maps.net/threads/guide-a-primer-on-basic-structures.38329/>

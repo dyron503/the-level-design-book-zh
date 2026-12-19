@@ -14,7 +14,7 @@ description: 设计玩家之间或玩家与NPC的实体冲突
 
 _如果你不打算在游戏内设计战斗，可以跳过此节直接开始学习_[_绘制关卡草图_](../layout/)_。_
 
-<figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption><p>《毁灭战士》（Doom）（1993）截图。《毁灭战士》是早期 FPS 的代表，许多战斗设计模式仍在影响今天的射击游戏</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f001-f643809ae3f5.webp" alt=""><figcaption><p>《毁灭战士》（Doom）（1993）截图。《毁灭战士》是早期 FPS 的代表，许多战斗设计模式仍在影响今天的射击游戏</p></figcaption></figure>
 
 ## 战斗系统
 
@@ -31,7 +31,7 @@ _如果你不打算在游戏内设计战斗，可以跳过此节直接开始学�
 
 _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../appendix/tools.md)
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption><p>Mike Stout 的演讲 《走进玩具箱： 探究 Skylanders Spyro's Adventure 的设计》（<a href="https://www.gdcvault.com/play/1015838/Reaching-Into-the-Toy-Chest">"Reaching Into Toy-Chest：A Look into Skylanders Spyro's Adventure's Design "</a>）幻灯片，来自 GDC 2012</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f002-0af23b0a19d5.webp" alt=""><figcaption><p>Mike Stout 的演讲 《走进玩具箱： 探究 Skylanders Spyro's Adventure 的设计》（<a href="https://www.gdcvault.com/play/1015838/Reaching-Into-the-Toy-Chest">"Reaching Into Toy-Chest：A Look into Skylanders Spyro's Adventure's Design "</a>）幻灯片，来自 GDC 2012</p></figcaption></figure>
 
 即便只是修改已有的含战斗游戏，你也须能够从理论上解释它如何运作。含战斗游戏无论单人或多人，都以某种方式具备下面这些要素：
 
@@ -41,7 +41,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 
 在大型商业工作室中岗位很细，关卡策划之职并不囊括这些核心战斗要素。但是，身为关卡策划不了解这些要素的话，也很难制作关卡。
 
-<figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption><p>图片来自迈克尔-巴克利（Michael Barclay）等人的<a href="https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for"> "创造冲突：3A 级动作游戏的战斗设计"（Creating Conflict: Combat Design for AAA Action Games），</a>来自 GDC 2016</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f003-bc6a724ac433.webp" alt=""><figcaption><p>图片来自迈克尔-巴克利（Michael Barclay）等人的<a href="https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for"> "创造冲突：3A 级动作游戏的战斗设计"（Creating Conflict: Combat Design for AAA Action Games），</a>来自 GDC 2016</p></figcaption></figure>
 
 ### 战斗机制
 
@@ -66,7 +66,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 * 伤害、范围、开火速度、弹量等**数据**
 * **强度区间**，玩家在不同时候选择最适合/有效的武器
 
-<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption><p>《毁灭战士》（1993）中的武器启发了之后许多射击游戏：(1) 电锯，(2) 手枪，(3) 霰弹枪，(4) 超级霰弹枪，(5) 橡皮枪，(6) 火箭发射器，(7) 等离子枪，(8) BFG</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f004-3a2839a7415d.webp" alt=""><figcaption><p>《毁灭战士》（1993）中的武器启发了之后许多射击游戏：(1) 电锯，(2) 手枪，(3) 霰弹枪，(4) 超级霰弹枪，(5) 橡皮枪，(6) 火箭发射器，(7) 等离子枪，(8) BFG</p></figcaption></figure>
 
 ### 经济系统
 
@@ -80,7 +80,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 * **玩家成长：**&#x7ECF;验值、被动技、升级、装备等长线收益
   * 例如：玩家的生命值为 99%，但有一条被动技能——如果生命值满了，就能获得双倍伤害——就大概率会决定还是选择 +25% 生命值的物品，因为伤害奖励比浪费的治疗值更有价值
 
-<figure><img src="../../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption><p>用于动作 RPG 游戏《战神：毁灭之战》（God of War: Ragnarok）（2022）的武器升级电子表格，摘自罗伯-迈耶（Rob Meyer）的演讲 "命运的抉择：毁灭之战的战斗规模"（<a href="https://youtu.be/6iTBqcBv5QA?t=1311">"Reckoning With Fate: Combat At The Scale of Ragnarok" </a>）（2023 年）（来自 YouTube）。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f005-9e00bd4f36e3.webp" alt=""><figcaption><p>用于动作 RPG 游戏《战神：毁灭之战》（God of War: Ragnarok）（2022）的武器升级电子表格，摘自罗伯-迈耶（Rob Meyer）的演讲 "命运的抉择：毁灭之战的战斗规模"（<a href="https://youtu.be/6iTBqcBv5QA?t=1311">"Reckoning With Fate: Combat At The Scale of Ragnarok" </a>）（2023 年）（来自 YouTube）。</p></figcaption></figure>
 
 > 「我们在纸上建模，得出获得齿轮和进化的合适期望；之后在不断测试和迭代中让游玩情况和期望模型匹配。
 >
@@ -106,7 +106,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 
 注意：没有游戏能全然归入某一类。括号里的内容仅作示例，或可视作看待所列出游戏之特定方式。
 
-<figure><img src="../../.gitbook/assets/image (40).png" alt=""><figcaption><p>American McGee 和 Sandy Petersen 在 毁灭战士 2（Doom 2） 中的标志性关卡“Dead Simple”截图。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f006-68b699c5fb6d.webp" alt=""><figcaption><p>American McGee 和 Sandy Petersen 在 毁灭战士 2（Doom 2） 中的标志性关卡“Dead Simple”截图。</p></figcaption></figure>
 
 ### 经典战斗
 
@@ -120,7 +120,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 
 类 《黑暗之魂》 的动作角色扮演游戏通过 「闪避翻滚」 和 「无敌帧」（I 帧）正式确立了躲避机制，玩家可在良好的时机规避所有伤害。学习观察敌人的动作，并重新跑位/躲避以避开攻击，通常比使用最好的武器或拥有最好的装备更重要。
 
-<figure><img src="../../.gitbook/assets/image (41).png" alt=""><figcaption><p>雷神之锤（1996） 的屏幕截图，1996 年原始画面</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f007-b16d142738d8.webp" alt=""><figcaption><p>雷神之锤（1996） 的屏幕截图，1996 年原始画面</p></figcaption></figure>
 
 ### 军事写实战斗
 
@@ -128,7 +128,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 
 近年来流行的战术竞技游戏类型最初起源于写实军事模拟射击游戏 《武装突袭》（ARMA）系列的模组，其许多设计理念延续到首款商业上取得巨大成功的战术竞技射击游戏 《绝地求生》 中。即使是在 《堡垒之夜》 或《Apex英雄》 这类军事色彩较弱的战术竞技游戏中，新玩家常会冷不防地被百米外看不见的狙击手击毙。然而，一切都取决于玩家收集物资和枪支的能力，这为每局游戏增添了库存管理的元素以及类似角色扮演游戏的成长机制。
 
-<figure><img src="../../.gitbook/assets/image (42).png" alt=""><figcaption><p>戴夫·约翰斯顿（Dave Johnston）为 《反恐精英1.6》 的标志性多人地图：炙热沙城II所截图</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f008-aa8c421751c0.webp" alt=""><figcaption><p>戴夫·约翰斯顿（Dave Johnston）为 《反恐精英1.6》 的标志性多人地图：炙热沙城II所截图</p></figcaption></figure>
 
 ### 现代战斗
 
@@ -140,7 +140,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 
 《军团要塞 2》 等多人团队射击游戏极为看重治疗，每支队伍都少不了治疗者。《守望先锋》 以 《光环》 的护盾再生机制为蓝本进一步优化。《战争机器》 《秘境探险》 等掩体射击游戏具备生命值自动恢复设定，并与寻找掩体挂钩。玩家参与现代战斗就是在挨揍、躲避和回血间循环。
 
-<figure><img src="../../.gitbook/assets/image (43).png" alt=""><figcaption><p>人气多人地图 「血腥溪谷」 的游戏截图，该地图来自 Bungie 出品的《光环： 战斗进化》</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f009-b2e749fad141.webp" alt=""><figcaption><p>人气多人地图 「血腥溪谷」 的游戏截图，该地图来自 Bungie 出品的《光环： 战斗进化》</p></figcaption></figure>
 
 ## 待完善：战斗设计方法
 
@@ -169,7 +169,7 @@ _推荐制作模组和研究的的包含战斗要素游戏见_[_工具_](../../a
 
 我们建议按上述顺序展开战斗设计。每个环节都取决于前一环节。设计战斗遭遇，得先设计敌人；协调掩体运用，得先构想战斗走向；平衡地图前，则需先弄清合理的掩体布局模式 。
 
-<figure><img src="../../.gitbook/assets/image (44).png" alt=""><figcaption><p>2001 年的 《光环》 中一些敌方角色。这款早期主机第一人称射击游戏推广了动态小队战斗和载具玩法。</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0009-f010-1ac8686ea63b.webp" alt=""><figcaption><p>2001 年的 《光环》 中一些敌方角色。这款早期主机第一人称射击游戏推广了动态小队战斗和载具玩法。</p></figcaption></figure>
 
 ## 总结一下……
 

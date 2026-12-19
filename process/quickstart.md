@@ -17,7 +17,7 @@ description: 概述电子游戏关卡设计的一般工作流程和概念
 
 如果您不知道从哪里开始，请尝试做所有事情。随着经验的积累，您将了解何时跳过或扩展某个步骤。
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>Dave“DaveJ”Johnston 为《反恐精英》 1.6 设计的 de_dust 地下通道</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f001-7a024a15c1aa.webp" alt=""><figcaption><p>Dave“DaveJ”Johnston 为《反恐精英》 1.6 设计的 de_dust 地下通道</p></figcaption></figure>
 
 ## 按需定制流程
 
@@ -39,7 +39,7 @@ description: 概述电子游戏关卡设计的一般工作流程和概念
 
 _有关概念规划的更多信息见_[_预制作_](pre_production/)
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>《最后生还者》（顽皮狗）内部规划板的照片，来自维多利亚和阿尔伯特博物馆的 「电子游戏」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f002-111ba27bf1a5.webp" alt=""><figcaption><p>《最后生还者》（顽皮狗）内部规划板的照片，来自维多利亚和阿尔伯特博物馆的 「电子游戏」</p></figcaption></figure>
 
 ### 2.战斗设计（可选）
 
@@ -53,7 +53,7 @@ _设计战斗、武器和敌人的更多信息见_[_战斗设计_](combat/)
 
 _推荐修改的格斗游戏列表见_[_工具_](../appendix/tools.md)
 
-<figure><img src="../.gitbook/assets/image (3) (1) (1).png" alt=""><figcaption><p>电子表格详细展示了《战神》 (2018) 女武神 Boss 的技能组，<a href="https://twitter.com/jasondeheras/status/1376005158656638977">作者：Jason de Heras（来自 X）</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f003-ae5c9c6656dc.webp" alt=""><figcaption><p>电子表格详细展示了《战神》 (2018) 女武神 Boss 的技能组，<a href="https://twitter.com/jasondeheras/status/1376005158656638977">作者：Jason de Heras（来自 X）</a></p></figcaption></figure>
 
 ### 3.绘制关卡草图
 
@@ -67,7 +67,7 @@ _推荐修改的格斗游戏列表见_[_工具_](../appendix/tools.md)
 
 _视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
 
-<figure><img src="../.gitbook/assets/image (4) (1).png" alt=""><figcaption><p>《军团要塞：经典》 多人游戏地图 「Warpath」 的关卡草图，作者：Robin Walker</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f004-65d2c0c912ff.webp" alt=""><figcaption><p>《军团要塞：经典》 多人游戏地图 「Warpath」 的关卡草图，作者：Robin Walker</p></figcaption></figure>
 
 ### 4.搭建白盒
 
@@ -79,7 +79,7 @@ _视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
 
 白盒文件是加载到游戏引擎中的可玩关卡/场景文件。
 
-<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption><p>《神秘海域4》 （顽皮狗）中 "island arrival" 关卡白盒截图，作者：Em Schatz </p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f005-13d07230e3fc.webp" alt=""><figcaption><p>《神秘海域4》 （顽皮狗）中 "island arrival" 关卡白盒截图，作者：Em Schatz </p></figcaption></figure>
 
 ### 5.编写脚本
 
@@ -93,7 +93,7 @@ _视觉空间规划的更多信息见_[_绘制关卡草图_](layout/)
 
 _使得关卡可玩的更多信息见_[_编写脚本_](scripting/)
 
-<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption><p>在早期版本的 <em>Gone Home</em> 中，门的表现不大正常……摘自<a href="https://fullbright.company/2012/07/02/code-judo/">博客文章 “Code Judo” 作者 Johnnemann Nordhagen</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f006-de28ed0a01f0.webp" alt=""><figcaption><p>在早期版本的 <em>Gone Home</em> 中，门的表现不大正常……摘自<a href="https://fullbright.company/2012/07/02/code-judo/">博客文章 “Code Judo” 作者 Johnnemann Nordhagen</a></p></figcaption></figure>
 
 ### 6.打光
 
@@ -105,7 +105,7 @@ _使得关卡可玩的更多信息见_[_编写脚本_](scripting/)
 
 _光照设计的更多信息见_[_打光_](lighting/)
 
-<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption><p><a href="https://www.artstation.com/artwork/lBLzJ">Harley Wilson</a> 的中世纪灯光研究与灯光实体<a href="https://www.artstation.com/artwork/lBLzJ">（来自 Artstation.com）</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f007-c5afca7e1185.webp" alt=""><figcaption><p><a href="https://www.artstation.com/artwork/lBLzJ">Harley Wilson</a> 的中世纪灯光研究与灯光实体<a href="https://www.artstation.com/artwork/lBLzJ">（来自 Artstation.com）</a></p></figcaption></figure>
 
 ### 7.场景美术设计
 
@@ -117,7 +117,7 @@ _光照设计的更多信息见_[_打光_](lighting/)
 
 _对关卡进行视觉包装的更多信息见_[_场景美术_](environment_art/)
 
-<figure><img src="../.gitbook/assets/image (1).webp" alt=""><figcaption><p>《狙击精英》 中雪地军事码头关卡开发过程的 GIF 动画</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/p0003-f008-d4e80f4c5d41.webp" alt=""><figcaption><p>《狙击精英》 中雪地军事码头关卡开发过程的 GIF 动画</p></figcaption></figure>
 
 ### 8.发布
 

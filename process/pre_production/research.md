@@ -48,7 +48,7 @@ description: 探究、分析并拆解其它关卡/现实世界中的参考
 
 这里得到的草图或白盒不会投入使用，但在之后的环节中可用作改进实际草图或白盒的有力工具。
 
-<figure><img src="../../.gitbook/assets/image (29).png" alt=""><figcaption><p>在《Untitled Goose Game》中重现真实的英国村庄；<a href="https://www.youtube.com/watch?v=cCsMz5tUXmc">摘自 Jake Strasser 为 GDC 2021 撰写的“Google 地图，而不是灰盒：Untitled Goose Game 的数字位置侦察”（来自 YouTube）</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0006-f001-1206d2ded321.webp" alt=""><figcaption><p>在《Untitled Goose Game》中重现真实的英国村庄；<a href="https://www.youtube.com/watch?v=cCsMz5tUXmc">摘自 Jake Strasser 为 GDC 2021 撰写的“Google 地图，而不是灰盒：Untitled Goose Game 的数字位置侦察”（来自 YouTube）</a></p></figcaption></figure>
 
 ## 从游戏中获得参考
 
@@ -66,7 +66,7 @@ description: 探究、分析并拆解其它关卡/现实世界中的参考
 > \
 > &#xNAN;_\[...] 浅浅地下降到地下通道可能是我最喜欢这张图的方面；无论是从美学角度出发，还是作为一名花上很多时间在顶部拿着斯太尔侦察步枪爆别人头的玩家。_
 
-<figure><img src="../../.gitbook/assets/image (30).png" alt=""><figcaption><p>Dave Johnston 为 《反恐精英1.6》 设计的炙热沙城地下通道</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0003-f001-7a024a15c1aa.webp" alt=""><figcaption><p>Dave Johnston 为 《反恐精英1.6》 设计的炙热沙城地下通道</p></figcaption></figure>
 
 Johnston 的评论提供了搭建地下通道的技巧：避免阴暗、洞穴般封闭和死气沉沉的空间。你可以将第一次尝试与最终一条长长的、阳光充足、向下通往低能见度隧道的浅坡比较。这种[平衡](../combat/map_balance.md)设计出了有着微妙垂直移动和较长视线的狙击手通道。
 
@@ -100,9 +100,9 @@ Johnston 的评论提供了搭建地下通道的技巧：避免阴暗、洞穴�
 
 以下面的布鲁克林大桥上色过程为例。请注意上半部分有两个尖尖的哥特式拱门，每个垂直方向的高度都有很强的装饰条分割；结构的其余部分则是一些方方正正的米色砖块。 此外，塔楼还具有明显的左右对称性，这意味着我们可以通过建造塔楼的一侧，然后复制粘贴到另一侧来节省时间。 如果我们要学习现实世界的参考，还可以查找示意图和平面图，深入理解形状和比例。
 
-<figure><img src="../../.gitbook/assets/image (31).png" alt=""><figcaption><p>用涂色拆解布鲁克林大桥塔楼的示例。这里用色块突出对称和重复的结构</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0006-f003-0a4c1f1858e0.webp" alt=""><figcaption><p>用涂色拆解布鲁克林大桥塔楼的示例。这里用色块突出对称和重复的结构</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption><p>Lea Kronenberger 的概念艺术分解示例； Chong Fei Giap 的概念艺术（<a href="https://www.beyondextent.com/articles/balancing-modularity-and-uniqueness-in-environment-art">来自 Beyond Extent</a> ）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0006-f004-8b9e6f5d3881.webp" alt=""><figcaption><p>Lea Kronenberger 的概念艺术分解示例； Chong Fei Giap 的概念艺术（<a href="https://www.beyondextent.com/articles/balancing-modularity-and-uniqueness-in-environment-art">来自 Beyond Extent</a> ）</p></figcaption></figure>
 
 ## 情绪板
 
@@ -112,7 +112,7 @@ Johnston 的评论提供了搭建地下通道的技巧：避免阴暗、洞穴�
 
 收集参考并进行比照后，策划会对目标体验有更具体的思路。不仅如此，将情绪板呈给其余可能具备其它看法或思路的团队成员观看也更利于诠释设计意图。
 
-<figure><img src="../../.gitbook/assets/image (33).png" alt=""><figcaption><p>从左至右：Stavvas 的 「意大利别墅」 项目示例情绪板（《杀手》（Hitman）的截图）、白盒和 art pass。<a href="https://polycount.com/discussion/171905/ue4-italian-villa-environment">（来自 Polycount）</a></p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/p0006-f005-08505638c760.webp" alt=""><figcaption><p>从左至右：Stavvas 的 「意大利别墅」 项目示例情绪板（《杀手》（Hitman）的截图）、白盒和 art pass。<a href="https://polycount.com/discussion/171905/ue4-italian-villa-environment">（来自 Polycount）</a></p></figcaption></figure>
 
 ## 总结一下——
 
