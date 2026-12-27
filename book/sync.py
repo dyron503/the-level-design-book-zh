@@ -5,6 +5,8 @@ import re
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import getproxies, proxy_bypass
 
 BASE = "https://book.leveldesignbook.com/"
 DATA = Path("translation")
@@ -40,16 +42,30 @@ def sha(data):
     return hashlib.sha256(data if isinstance(data, bytes) else data.encode()).hexdigest()
 
 
+class DownloadError(ValueError):
+    pass
+
+
 def download(url):
     # Keep signed URLs out of logs and the process command line.
     if not url.startswith("https://") or any(c in url for c in '"\\\r\n'):
         raise ValueError("无效 HTTPS 地址")
+    env = os.environ.copy()
+    # curl reads proxy environment variables but does not use Windows proxy settings.
+    if os.name == "nt" and not any(env.get(key) for key in ("HTTPS_PROXY", "ALL_PROXY")):
+        host = urlsplit(url).hostname
+        proxy = getproxies().get("https")
+        if proxy and not proxy_bypass(host):
+            env["HTTPS_PROXY"] = proxy
     result = subprocess.run(
         ["curl", "-q", "-fsL", "--proto", "=https", "--retry", "3", "--retry-all-errors",
          "--max-time", "40", "--max-filesize", "52428800", "-K", "-"],
-        input=f'url = "{url}"\n'.encode(), capture_output=True)
+        input=f'url = "{url}"\n'.encode(), capture_output=True, env=env)
     if result.returncode or not result.stdout:
-        raise ValueError(f"下载失败 (curl {result.returncode})")
+        reason = "TLS 握手失败" if result.returncode == 35 else "下载失败"
+        if b"connection was reset" in result.stderr.lower():
+            reason += "，连接被重置"
+        raise DownloadError(f"{reason} (curl {result.returncode})")
     return result.stdout
 
 

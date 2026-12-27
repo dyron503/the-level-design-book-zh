@@ -29,6 +29,8 @@ python -m book start P0036
 
 草稿只保存在本机，Git 不会备份。翻译时请保留图片署名、来源链接和 GitBook 特殊标记。遇到不确定的译名，可以用 `python -m book glossary search flow` 查询。新增或修订术语时，直接编辑[术语表](appendix/glossary.md)，再运行 `python -m book glossary sort` 排序。
 
+图片下载因网络问题失败时，可以先翻译正文。请保留草稿里的 `book-pending:` 占位地址，保存编辑后重新运行同一条 `start` 命令补图。工具只替换占位地址，补图后请在编辑器中重新加载文件。中文稿仍有占位地址时不能写入正式页面。
+
 ### 3. 核对、写入并提交
 
 先用开稿时的版本号预览差异。以下命令中的 `REV` 需替换为 `start` 打印的版本号。
