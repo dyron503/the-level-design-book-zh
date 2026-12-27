@@ -10,6 +10,7 @@
 | affordance | 可供性 | 在物品的某个方面，具有让人明显知道该如何使用它的特性。例如门提供“打开”的功能，椅子提供“支撑”的功能。 |
 | arena | 战斗场地 | 有数条道路的开放战斗区域，并且中央有一些掩体<br>迭代译名：竞技场 |
 | art pass | 待译 | An art pass is the process of adding these details. |
+| articulation | 分节 | 通过形体的组织使各组成部分具有明确的独立性。 |
 
 ## B
 
@@ -44,6 +45,7 @@
 
 | 英文 | 中文 | 备注 |
 | --- | --- | --- |
+| enclosure | 围合 | 通过墙体等空间要素限定空间的方式。 |
 | encounter | 遭遇战 |  |
 | environment art | 关卡美术／环境艺术 | 前者在游戏语境下使用。后者是一个单独学科，研究现实中的环境 |
 | environmental artist | 关卡美术设计师 |  |
@@ -68,6 +70,7 @@
 | 英文 | 中文 | 备注 |
 | --- | --- | --- |
 | Hero's journey | 英雄旅程 | https://zh.wikipedia.org/wiki/%E8%8B%B1%E9%9B%84%E6%97%85%E7%A8%8B |
+| hierarchy | 主次层级 | 空间或形体在功能、视觉及感知上的重要性关系。 |
 | high level concept | 高概念 | 电影行业术语。作品的核心概念（例如 what if？），利于推广。<br>见：https://zh.wikipedia.org/zh-cn/%E9%AB%98%E6%A6%82%E5%BF%B5 |
 
 ## L
@@ -85,6 +88,7 @@
 | 英文 | 中文 | 备注 |
 | --- | --- | --- |
 | map | 地图 |  |
+| mass | 体块 | 构成空间的独立三维形体。 |
 | massing | 建筑体量 |  |
 | mechanic, core mechanics, secondary mechanics | 机制，核心机制，次级机制 |  |
 | metrics | 关卡标准参数 | 障碍物的高度、门的大小等尺度，在关卡各处保持一致 |
@@ -107,6 +111,7 @@
 | playtesting | 跑测 | 测试关卡结构的行为<br>迭代译名：游戏测试<br>仍然在纠结 |
 | POI (Point Of Interest) | 兴趣点 | 游戏中让人产生 "想去看看" 想法的地方 |
 | pre-production | 预制作 | 在考虑是否改为前期制作；需要进一步翻译再做决定。<br>迭代译名：前期制作<br>考证后，参照电影业界术语 |
+| program | 功能组织 | 建筑学术语，指空间承担的功能及其组织关系。 |
 
 ## R
 
@@ -132,6 +137,7 @@
 | 英文 | 中文 | 备注 |
 | --- | --- | --- |
 | verticality | 垂直移动 | 垂直方向上的玩家流动 |
+| vista | 景观视野 | 具有一定观赏价值的空间景观或远眺视野。 |
 
 ## W
 
