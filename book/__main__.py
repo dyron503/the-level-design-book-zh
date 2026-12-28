@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from . import glossary
-from .media import localize
+from .media import MANIFEST, localize
 from .sync import (BASE, DATA, INDEX, load, normalize, raw_page, read, save,
                    sha, snapshot, sync, write)
 
@@ -67,14 +67,16 @@ def start(pid, pages, keep=False):
     folder = draft(pid)
     state = folder / "state.json"
     work = folder / "zh.md"
-    if state.exists():
-        print(work, load(state)["rev"])
+    info = load(state)
+    retry = info.get("pending", {})
+    if info and not retry:
+        print(work, info["rev"])
         return
-    if work.exists():
+    if not info and work.exists():
         raise ValueError("存在未登记草稿，请检查 " + str(work))
     target = Path(p["zh"])
     zh = content(target)
-    rev = p["latest"]
+    rev = info.get("rev", p["latest"])
     snap = snapshot(pid, rev)
     source = read(snap)
     try:
@@ -85,7 +87,24 @@ def start(pid, pages, keep=False):
         raw = raw_page(p["slug"])
     if normalize(raw) != source:
         raise ValueError("上游已有新版，请先 sync")
-    source = localize(pid, raw, source, load(snap.with_suffix(".json")), keep)
+    pending = {}
+    keep = info.get("keep", keep)
+    source = localize(pid, raw, source, load(snap.with_suffix(".json")), keep, pending)
+    if pending:
+        print(f"还有 {len(pending)} 张图片待补，可以先翻译。重试请运行 python -m book start {pid}")
+    if retry:
+        records = load(MANIFEST)[pid]
+        for path in (folder / "en.md", work):
+            original = text = read(path)
+            for key, marker in retry.items():
+                if key not in pending:
+                    relative = Path(os.path.relpath(records[key]["path"], folder)).as_posix()
+                    text = text.replace(marker, relative)
+            if text != original:
+                write(path, text)
+        save(state, dict(info, pending=pending))
+        print(work, rev)
+        return
     en = rebase(translated(source, pages), Path("."), folder)
     write(folder / "en.md", en)
     if placeholder(zh):
@@ -93,7 +112,7 @@ def start(pid, pages, keep=False):
     else:
         body = rebase(zh, target.parent, folder)
     write(work, body)
-    save(state, dict(rev=rev, base=sha(zh), target=p["zh"]))
+    save(state, dict(rev=rev, base=sha(zh), target=p["zh"], pending=pending, keep=keep))
     print(work, rev)
 
 
@@ -141,6 +160,8 @@ def finish(pid, pages, rev, apply):
     if p["zh"] != state["target"] or sha(old) != state["base"]:
         raise ValueError("中文文件已变化，请手动合并")
     body = rebase(read(folder/"zh.md"), folder, path.parent)
+    if "book-pending:" in body:
+        raise ValueError(f"译文仍有待补图片，请重新运行 python -m book start {pid}")
     if placeholder(body) or body.count("broken-reference") > old.count("broken-reference"):
         raise ValueError("正文为空或存在失效链接")
     check_images(body, path.parent)

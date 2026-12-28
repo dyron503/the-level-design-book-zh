@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from .sync import ASSETS, CACHE, DATA, TOKEN, download, load, save, sha, write
+from .sync import ASSETS, CACHE, DATA, TOKEN, DownloadError, download, load, save, sha, write
 
 MANIFEST = DATA / "assets.json"
 LEGACY = DATA / "legacy-assets.json"
@@ -75,7 +75,7 @@ def optimize(data, keep=False):
         return data, ext
 
 
-def localize(pid, raw, source, expected, keep=False):
+def localize(pid, raw, source, expected, keep=False, pending=None):
     manifest = load(MANIFEST)
     records = manifest.setdefault(pid, {})
     migrated = load(LEGACY)
@@ -85,14 +85,22 @@ def localize(pid, raw, source, expected, keep=False):
     used = {record["number"] for record in records.values()}
     by_pixels = {entry["pixels"]: entry for entry in migrated.values()}
     existing = {sha(f.read_bytes()): f for f in sorted(ASSETS.glob("*")) if f.is_file()}
-    for key, url in images(raw).items():
+    urls = images(raw)
+    for index, (key, url) in enumerate(urls.items(), 1):
         previous = records.get(key)
         if previous and not keep:
             cached = Path(previous["path"])
             if (previous["pixels"] == expected.get(key, previous["initial"])
                     and cached.exists() and sha(cached.read_bytes()) == previous["output"]):
                 continue
-        data = original(url)
+        try:
+            data = original(url)
+        except DownloadError as error:
+            if pending is None:
+                raise
+            pending[key] = "book-pending:" + sha(key)
+            print(f"{pid} 第 {index}/{len(urls)} 张图 {urlsplit(url).hostname} {error}，稍后补图")
+            continue
         digest = fingerprint(data)
         if previous is None:
             number = next((n for n, old in sorted(reserved.items())
@@ -120,6 +128,8 @@ def localize(pid, raw, source, expected, keep=False):
         print(pid, item["number"], len(data), "->", len(output))
     save(MANIFEST, manifest)
     def replace(m):
+        if pending and m[1] in pending:
+            return m[0][:m.start(1)-m.start()] + pending[m[1]]
         path = records[m[1]]["path"].replace(" ", "%20").replace("(", "%28").replace(")", "%29")
         return m[0][:m.start(1)-m.start()] + "/" + path
     return IMAGE.sub(replace, source)

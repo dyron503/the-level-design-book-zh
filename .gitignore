@@ -156,3 +156,7 @@ cython_debug/
 # End of https://www.toptal.com/developers/gitignore/api/python,jupyternotebooks
 
 /translation/drafts/
+
+# 本地编辑器与写作插件状态（不随仓库共享）
+/.obsidian/
+/Word-Smith/

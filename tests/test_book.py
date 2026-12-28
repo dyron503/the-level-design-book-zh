@@ -11,7 +11,7 @@ from PIL import Image
 from book.__main__ import (SUMMARY, check_images, draft, finish, rebase, start,
                            status)
 from book.media import LEGACY, MANIFEST, fingerprint, images, localize, verify
-from book.sync import (BASE, CACHE, INDEX, load, normalize, read, save, snapshot,
+from book.sync import (BASE, CACHE, INDEX, DownloadError, load, normalize, read, save, snapshot,
                        sha, sync, write)
 
 
@@ -59,6 +59,32 @@ class BookTests(unittest.TestCase):
         write(Path("README.md"), "# 外部修改\n")
         with self.assertRaises(ValueError):
             finish("P0001", pages, pages["P0001"]["latest"], True)
+
+    def test_tls_failure_keeps_draft_and_retry_preserves_edits(self):
+        host = "https://1666186240-files.gitbook.io/"
+        self.source = f"# Home\n\n![one]({host}a.png)\n![two]({host}b.png?alt=media&token=private)"
+        sync()
+        pages = load(INDEX)
+        rev = pages["P0001"]["latest"]
+        buf = io.BytesIO()
+        Image.new("RGB", (10, 10), "blue").save(buf, "PNG")
+        with patch("book.media.download", side_effect=[buf.getvalue(), DownloadError("curl 35")]):
+            start("P0001", pages)
+        path = draft("P0001")/"zh.md"
+        self.assertIn("book-pending:", read(path))
+        self.assertNotIn("private", read(path))
+        write(path, read(path) + "\n我的译文\n")
+        with self.assertRaisesRegex(ValueError, "待补图片"):
+            finish("P0001", pages, rev, True)
+        with patch("book.media.download", return_value=buf.getvalue()) as fetch:
+            start("P0001", pages)
+            self.assertEqual(fetch.call_count, 1)
+        self.assertIn("我的译文", read(path))
+        for name in ("en.md", "zh.md"):
+            text = read(path.parent/name)
+            self.assertNotIn("book-pending:", text)
+            self.assertEqual(text.count(".gitbook/assets/"), 2)
+        finish("P0001", pages, rev, True)
 
     def test_index_and_failure(self):
         before = read(INDEX)
